@@ -4,7 +4,7 @@
       "full_name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stars": 304296,
+      "stars": 309420,
       "lang": "JavaScript",
       "topics": [
         "ai-agents",
@@ -14,7 +14,7 @@
         "developer-tools",
         "llm"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Skills"
     },
@@ -22,7 +22,7 @@
       "full_name": "multica-ai/andrej-karpathy-skills",
       "url": "https://github.com/multica-ai/andrej-karpathy-skills",
       "desc": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
-      "stars": 233651,
+      "stars": 235279,
       "lang": null,
       "topics": [],
       "pushed": "2026-04-20",
@@ -33,7 +33,7 @@
       "full_name": "farion1231/cc-switch",
       "url": "https://github.com/farion1231/cc-switch",
       "desc": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-      "stars": 154894,
+      "stars": 156627,
       "lang": "Rust",
       "topics": [
         "ai-tools",
@@ -43,7 +43,7 @@
         "desktop-app",
         "grok"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Skills"
     },
@@ -51,7 +51,7 @@
       "full_name": "Graphify-Labs/graphify",
       "url": "https://github.com/Graphify-Labs/graphify",
       "desc": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained,",
-      "stars": 148811,
+      "stars": 152414,
       "lang": "Python",
       "topics": [
         "ai-agents",
@@ -61,15 +61,15 @@
         "code-analysis",
         "code-search"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Skills"
     },
     {
       "full_name": "JuliusBrussee/caveman",
       "url": "https://github.com/JuliusBrussee/caveman",
-      "desc": "🪨 why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman.",
-      "stars": 120666,
+      "desc": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "stars": 122363,
       "lang": "Go",
       "topics": [
         "ai",
@@ -79,7 +79,7 @@
         "claude-code",
         "llm"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Skills"
     },
@@ -87,7 +87,7 @@
       "full_name": "tt-a1i/archify",
       "url": "https://github.com/tt-a1i/archify",
       "desc": "Turn any idea, plan, or codebase into a beautiful interactive diagram. An agent skill for Claude Code, Codex, and more.",
-      "stars": 97078,
+      "stars": 99044,
       "lang": "JavaScript",
       "topics": [
         "agent-skills",
@@ -97,33 +97,15 @@
         "claude-skills",
         "codex"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Skills"
-    },
-    {
-      "full_name": "ruvnet/ruflo",
-      "url": "https://github.com/ruvnet/ruflo",
-      "desc": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG int",
-      "stars": 81856,
-      "lang": "TypeScript",
-      "topics": [
-        "agent-memory",
-        "agent-orchestration",
-        "agentic-ai",
-        "agentic-workflow",
-        "ai-agents",
-        "autonomous-agents"
-      ],
-      "pushed": "2026-11-16",
-      "archived": false,
-      "kind": "Claude Code"
     },
     {
       "full_name": "OpenMontageInc/OpenMontage",
       "url": "https://github.com/OpenMontageInc/OpenMontage",
       "desc": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
-      "stars": 80900,
+      "stars": 82652,
       "lang": "Python",
       "topics": [
         "agent",
@@ -138,10 +120,28 @@
       "kind": "Skills"
     },
     {
+      "full_name": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "desc": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG int",
+      "stars": 82320,
+      "lang": "TypeScript",
+      "topics": [
+        "agent-memory",
+        "agent-orchestration",
+        "agentic-ai",
+        "agentic-workflow",
+        "ai-agents",
+        "autonomous-agents"
+      ],
+      "pushed": "2026-11-23",
+      "archived": false,
+      "kind": "Claude Code"
+    },
+    {
       "full_name": "coreyhaines31/marketingskills",
       "url": "https://github.com/coreyhaines31/marketingskills",
       "desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-      "stars": 60728,
+      "stars": 62199,
       "lang": "JavaScript",
       "topics": [
         "agent-skills",
@@ -151,6 +151,17 @@
         "claude-code",
         "claude-code-plugin"
       ],
+      "pushed": "2026-11-20",
+      "archived": false,
+      "kind": "Skills"
+    },
+    {
+      "full_name": "Nutlope/hallmark",
+      "url": "https://github.com/Nutlope/hallmark",
+      "desc": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+      "stars": 59964,
+      "lang": "CSS",
+      "topics": [],
       "pushed": "2026-11-11",
       "archived": false,
       "kind": "Skills"
@@ -159,7 +170,7 @@
       "full_name": "hesreallyhim/awesome-claude-code",
       "url": "https://github.com/hesreallyhim/awesome-claude-code",
       "desc": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable sho",
-      "stars": 58135,
+      "stars": 58664,
       "lang": "Python",
       "topics": [
         "agent-skills",
@@ -169,33 +180,15 @@
         "ai-workflows",
         "anthropic"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Claude Code"
     },
     {
-      "full_name": "K-Dense-AI/scientific-agent-skills",
-      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
-      "desc": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medici",
-      "stars": 57425,
-      "lang": "Python",
-      "topics": [
-        "agent-skills",
-        "ai-scientist",
-        "bioinformatics",
-        "chemoinformatics",
-        "claude",
-        "claude-skills"
-      ],
-      "pushed": "2026-11-16",
-      "archived": false,
-      "kind": "Skills"
-    },
-    {
       "full_name": "sickn33/agentic-awesome-skills",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "desc": "2,955+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "stars": 49793,
+      "desc": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "stars": 50200,
       "lang": "Python",
       "topics": [
         "agent-skills",
@@ -205,7 +198,7 @@
         "ai-coding",
         "ai-workflows"
       ],
-      "pushed": "2026-11-15",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Claude Code"
     },
@@ -213,14 +206,14 @@
       "full_name": "anthropics/claude-plugins-official",
       "url": "https://github.com/anthropics/claude-plugins-official",
       "desc": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
-      "stars": 47439,
+      "stars": 48045,
       "lang": "Python",
       "topics": [
         "claude-code",
         "mcp",
         "skills"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Claude Code"
     },
@@ -228,7 +221,7 @@
       "full_name": "wshobson/agents",
       "url": "https://github.com/wshobson/agents",
       "desc": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
-      "stars": 42574,
+      "stars": 42836,
       "lang": "Python",
       "topics": [
         "agent-skills",
@@ -238,7 +231,7 @@
         "antigravity",
         "claude"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Claude Code"
     },
@@ -246,7 +239,7 @@
       "full_name": "VoltAgent/awesome-agent-skills",
       "url": "https://github.com/VoltAgent/awesome-agent-skills",
       "desc": "A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
-      "stars": 37235,
+      "stars": 37478,
       "lang": null,
       "topics": [
         "agent-skills",
@@ -264,7 +257,7 @@
       "full_name": "mksglu/context-mode",
       "url": "https://github.com/mksglu/context-mode",
       "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI a",
-      "stars": 34169,
+      "stars": 34417,
       "lang": "JavaScript",
       "topics": [
         "antigravity",
@@ -274,7 +267,7 @@
         "claude-code-plugins",
         "claude-code-skill"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Claude Code"
     },
@@ -282,7 +275,7 @@
       "full_name": "davila7/claude-code-templates",
       "url": "https://github.com/davila7/claude-code-templates",
       "desc": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
-      "stars": 33842,
+      "stars": 34135,
       "lang": "Python",
       "topics": [
         "agent-skills",
@@ -292,7 +285,7 @@
         "claude",
         "claude-code"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Hooks"
     },
@@ -300,7 +293,7 @@
       "full_name": "alirezarezvani/claude-skills",
       "url": "https://github.com/alirezarezvani/claude-skills",
       "desc": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, ",
-      "stars": 29883,
+      "stars": 30340,
       "lang": "Python",
       "topics": [
         "agent-plugins",
@@ -310,7 +303,7 @@
         "anthropic-claude",
         "claude-ai"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Claude Code"
     },
@@ -318,7 +311,7 @@
       "full_name": "jarrodwatts/claude-hud",
       "url": "https://github.com/jarrodwatts/claude-hud",
       "desc": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
-      "stars": 29217,
+      "stars": 29291,
       "lang": "JavaScript",
       "topics": [
         "anthropic",
@@ -328,7 +321,7 @@
         "plugin",
         "statusline"
       ],
-      "pushed": "2026-11-10",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Claude Code"
     },
@@ -336,7 +329,7 @@
       "full_name": "OthmanAdi/planning-with-files",
       "url": "https://github.com/OthmanAdi/planning-with-files",
       "desc": "Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, deterministic completion ga",
-      "stars": 28091,
+      "stars": 28207,
       "lang": "Shell",
       "topics": [
         "agent-skills",
@@ -346,7 +339,7 @@
         "claude-code-skills",
         "claude-skills"
       ],
-      "pushed": "2026-11-11",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Claude Code"
     },
@@ -354,7 +347,7 @@
       "full_name": "VoltAgent/awesome-claude-code-subagents",
       "url": "https://github.com/VoltAgent/awesome-claude-code-subagents",
       "desc": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
-      "stars": 26598,
+      "stars": 26746,
       "lang": "Shell",
       "topics": [
         "ai-agent-framework",
@@ -369,10 +362,28 @@
       "kind": "Subagents"
     },
     {
+      "full_name": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure ",
+      "stars": 19310,
+      "lang": "Python",
+      "topics": [
+        "ai-security",
+        "anthropic",
+        "application-security",
+        "bug-bounty",
+        "bugbounty",
+        "bugcrowd"
+      ],
+      "pushed": "2026-11-23",
+      "archived": false,
+      "kind": "Slash commands"
+    },
+    {
       "full_name": "travisvn/awesome-claude-skills",
       "url": "https://github.com/travisvn/awesome-claude-skills",
       "desc": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows — particularly Claude Code",
-      "stars": 15842,
+      "stars": 15919,
       "lang": null,
       "topics": [
         "agentic-coding",
@@ -390,7 +401,7 @@
       "full_name": "sirmalloc/ccstatusline",
       "url": "https://github.com/sirmalloc/ccstatusline",
       "desc": "🚀 Beautiful highly customizable statusline for Claude Code CLI with powerline support, themes, and more.",
-      "stars": 13610,
+      "stars": 13674,
       "lang": "TypeScript",
       "topics": [
         "ai-tools",
@@ -400,24 +411,24 @@
         "git",
         "powerline"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "UI/statusline"
     },
     {
       "full_name": "Piebald-AI/claude-code-system-prompts",
       "url": "https://github.com/Piebald-AI/claude-code-system-prompts",
-      "desc": "All parts of Claude Code's system prompt, 27 builtin tool descriptions, sub agent prompts (Plan/Explore/Task), utility prompts (CLAUDE.md, compact,  statusline, magic docs, WebFetch, Bash cmd, security review, agent crea",
-      "stars": 13173,
+      "desc": "All parts of Claude Code's system prompt, builtin tool descriptions, subagent prompts (Plan/Explore/Task), and utility prompts.  Updated for each Claude Code version.",
+      "stars": 13217,
       "lang": "JavaScript",
       "topics": [
         "claude-code",
         "claude-code-system-prompts",
         "system-prompts"
       ],
-      "pushed": "2026-11-13",
+      "pushed": "2026-11-20",
       "archived": false,
-      "kind": "UI/statusline"
+      "kind": "Subagents"
     },
     {
       "full_name": "diet103/claude-code-infrastructure-showcase",
@@ -431,39 +442,10 @@
       "kind": "Hooks"
     },
     {
-      "full_name": "elementalsouls/Claude-BugHunter",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure ",
-      "stars": 7135,
-      "lang": "Python",
-      "topics": [
-        "ai-security",
-        "anthropic",
-        "application-security",
-        "bug-bounty",
-        "bugbounty",
-        "bugcrowd"
-      ],
-      "pushed": "2026-11-16",
-      "archived": false,
-      "kind": "Slash commands"
-    },
-    {
-      "full_name": "WorldFlowAI/everything-claude-code",
-      "url": "https://github.com/WorldFlowAI/everything-claude-code",
-      "desc": "Claude Code toolkit - agents, commands, skills, rules, and hooks for productive AI-assisted development",
-      "stars": 6464,
-      "lang": "JavaScript",
-      "topics": [],
-      "pushed": "2026-01-23",
-      "archived": false,
-      "kind": "Hooks"
-    },
-    {
       "full_name": "FlorianBruniaux/claude-code-ultimate-guide",
       "url": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
       "desc": "The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines.",
-      "stars": 6453,
+      "stars": 7220,
       "lang": "Python",
       "topics": [
         "agentic-coding",
@@ -473,7 +455,18 @@
         "ai-security",
         "anthropic"
       ],
-      "pushed": "2026-11-14",
+      "pushed": "2026-11-23",
+      "archived": false,
+      "kind": "Hooks"
+    },
+    {
+      "full_name": "WorldFlowAI/everything-claude-code",
+      "url": "https://github.com/WorldFlowAI/everything-claude-code",
+      "desc": "Claude Code toolkit - agents, commands, skills, rules, and hooks for productive AI-assisted development",
+      "stars": 6793,
+      "lang": "JavaScript",
+      "topics": [],
+      "pushed": "2026-01-23",
       "archived": false,
       "kind": "Hooks"
     },
@@ -481,7 +474,7 @@
       "full_name": "Dicklesworthstone/destructive_command_guard",
       "url": "https://github.com/Dicklesworthstone/destructive_command_guard",
       "desc": "A fast Rust safety hook that blocks destructive shell, git, and filesystem commands before AI coding agents run them. 50+ security packs (databases, Kubernetes, Docker, cloud, Terraform), heredoc/inline-script scanning, ",
-      "stars": 6365,
+      "stars": 6378,
       "lang": "Rust",
       "topics": [
         "ai-agents",
@@ -491,7 +484,7 @@
         "rust",
         "safety"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Hooks"
     }
@@ -501,7 +494,7 @@
       "full_name": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
       "desc": "Public repository for Agent Skills",
-      "stars": 195753,
+      "stars": 199363,
       "lang": "Python",
       "topics": [
         "agent-skills"
@@ -514,7 +507,7 @@
       "full_name": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 191915,
+      "stars": 197396,
       "lang": "JavaScript",
       "topics": [
         "agent-skills",
@@ -524,25 +517,7 @@
         "claude-code-plugin",
         "cursor-rules"
       ],
-      "pushed": "2026-10-29",
-      "archived": false,
-      "kind": "Skills"
-    },
-    {
-      "full_name": "addyosmani/agent-skills",
-      "url": "https://github.com/addyosmani/agent-skills",
-      "desc": "Production-grade engineering skills for AI coding agents.",
-      "stars": 118192,
-      "lang": "JavaScript",
-      "topics": [
-        "agent-skills",
-        "antigravity",
-        "claude-code",
-        "codex",
-        "cursor",
-        "skills"
-      ],
-      "pushed": "2026-11-14",
+      "pushed": "2026-11-22",
       "archived": false,
       "kind": "Skills"
     },
@@ -550,7 +525,7 @@
       "full_name": "Leonxlnx/taste-skill",
       "url": "https://github.com/Leonxlnx/taste-skill",
       "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-      "stars": 116645,
+      "stars": 120560,
       "lang": "JavaScript",
       "topics": [
         "agent-skills",
@@ -560,7 +535,25 @@
         "codex",
         "cursor"
       ],
-      "pushed": "2026-11-08",
+      "pushed": "2026-11-22",
+      "archived": false,
+      "kind": "Skills"
+    },
+    {
+      "full_name": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "desc": "Production-grade engineering skills for AI coding agents.",
+      "stars": 119951,
+      "lang": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "skills"
+      ],
+      "pushed": "2026-11-18",
       "archived": false,
       "kind": "Skills"
     },
@@ -568,7 +561,7 @@
       "full_name": "pbakaus/impeccable",
       "url": "https://github.com/pbakaus/impeccable",
       "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "stars": 111182,
+      "stars": 115487,
       "lang": "Rust",
       "topics": [
         "agent-skills",
@@ -577,7 +570,25 @@
         "design",
         "slop"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
+      "archived": false,
+      "kind": "Skills"
+    },
+    {
+      "full_name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "stars": 88788,
+      "lang": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "ai-agents",
+        "ai-video",
+        "ai-video-editor",
+        "animation"
+      ],
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Skills"
     },
@@ -585,7 +596,7 @@
       "full_name": "ComposioHQ/awesome-claude-skills",
       "url": "https://github.com/ComposioHQ/awesome-claude-skills",
       "desc": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
-      "stars": 79633,
+      "stars": 80148,
       "lang": "Python",
       "topics": [
         "agent-skills",
@@ -603,10 +614,10 @@
       "full_name": "vercel-labs/agent-skills",
       "url": "https://github.com/vercel-labs/agent-skills",
       "desc": "Vercel's official collection of agent skills",
-      "stars": 34183,
+      "stars": 34798,
       "lang": "JavaScript",
       "topics": [],
-      "pushed": "2026-11-12",
+      "pushed": "2026-11-20",
       "archived": false,
       "kind": "Skills"
     },
@@ -614,36 +625,18 @@
       "full_name": "muratcankoylan/Agent-Skills-for-Context-Engineering",
       "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
       "desc": "A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, or debugging agent systems that require effective context manage",
-      "stars": 18360,
+      "stars": 18407,
       "lang": "Python",
       "topics": [],
-      "pushed": "2026-10-12",
+      "pushed": "2026-11-21",
       "archived": false,
       "kind": "Skills"
-    },
-    {
-      "full_name": "NanmiCoder/cc-haha",
-      "url": "https://github.com/NanmiCoder/cc-haha",
-      "desc": "本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi-agent teams, Git worktrees, diffs, skil",
-      "stars": 15467,
-      "lang": "TypeScript",
-      "topics": [
-        "agent",
-        "ai",
-        "ai-agent",
-        "anthropic",
-        "claude",
-        "claude-code"
-      ],
-      "pushed": "2026-11-16",
-      "archived": false,
-      "kind": "Marketplace"
     },
     {
       "full_name": "ConardLi/garden-skills",
       "url": "https://github.com/ConardLi/garden-skills",
       "desc": "ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more.",
-      "stars": 15288,
+      "stars": 15696,
       "lang": "JavaScript",
       "topics": [
         "agent",
@@ -653,18 +646,36 @@
         "skills",
         "web-design"
       ],
-      "pushed": "2026-11-14",
+      "pushed": "2026-11-19",
       "archived": false,
       "kind": "Skills"
+    },
+    {
+      "full_name": "NanmiCoder/cc-haha",
+      "url": "https://github.com/NanmiCoder/cc-haha",
+      "desc": "本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi-agent teams, Git worktrees, diffs, skil",
+      "stars": 15534,
+      "lang": "TypeScript",
+      "topics": [
+        "agent",
+        "ai",
+        "ai-agent",
+        "anthropic",
+        "claude",
+        "claude-code"
+      ],
+      "pushed": "2026-11-23",
+      "archived": false,
+      "kind": "Marketplace"
     },
     {
       "full_name": "jakubkrehel/skills",
       "url": "https://github.com/jakubkrehel/skills",
       "desc": "A collection of agent skills that help you build great interfaces.",
-      "stars": 12245,
+      "stars": 12619,
       "lang": "Markdown",
       "topics": [],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-19",
       "archived": false,
       "kind": "Skills"
     },
@@ -672,7 +683,7 @@
       "full_name": "BehiSecc/awesome-claude-skills",
       "url": "https://github.com/BehiSecc/awesome-claude-skills",
       "desc": "A curated list of Claude Skills.",
-      "stars": 10438,
+      "stars": 10474,
       "lang": null,
       "topics": [],
       "pushed": "2026-11-02",
@@ -683,7 +694,7 @@
       "full_name": "tech-leads-club/agent-skills",
       "url": "https://github.com/tech-leads-club/agent-skills",
       "desc": "The secure, validated skill registry for professional AI coding agents. Extend Antigravity, Claude Code, Cursor, Copilot and more with absolute confidence.",
-      "stars": 7169,
+      "stars": 7198,
       "lang": "TypeScript",
       "topics": [
         "agent",
@@ -693,7 +704,7 @@
         "copilot",
         "cursor"
       ],
-      "pushed": "2026-11-12",
+      "pushed": "2026-11-21",
       "archived": false,
       "kind": "Registry"
     },
@@ -701,7 +712,7 @@
       "full_name": "heilcheng/awesome-agent-skills",
       "url": "https://github.com/heilcheng/awesome-agent-skills",
       "desc": "Tutorials, Guides and Agent Skills Directories",
-      "stars": 6395,
+      "stars": 6424,
       "lang": "TypeScript",
       "topics": [
         "agent-skills",
@@ -711,7 +722,7 @@
         "automation",
         "awesome"
       ],
-      "pushed": "2026-11-09",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Meta"
     },
@@ -719,12 +730,12 @@
       "full_name": "dotnet/skills",
       "url": "https://github.com/dotnet/skills",
       "desc": "Repository for skills to assist AI coding agents with .NET and C#",
-      "stars": 6232,
+      "stars": 6339,
       "lang": "C#",
       "topics": [
         "agent-skills"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Skills"
     },
@@ -732,7 +743,7 @@
       "full_name": "antfu/skills",
       "url": "https://github.com/antfu/skills",
       "desc": "Anthony Fu's curated collection of agent skills.",
-      "stars": 6072,
+      "stars": 6092,
       "lang": "TypeScript",
       "topics": [
         "agent-skills",
@@ -746,7 +757,7 @@
       "full_name": "iflytek/skillhub",
       "url": "https://github.com/iflytek/skillhub",
       "desc": "Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RBAC and audit logs, deploy   on-premise with Docker or Kubernetes.",
-      "stars": 5432,
+      "stars": 5478,
       "lang": "Java",
       "topics": [
         "agent-framework",
@@ -756,7 +767,7 @@
         "ai-orchestration",
         "audit-log"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Registry"
     },
@@ -764,7 +775,7 @@
       "full_name": "brycewang-stanford/Auto-Empirical-Research-Skills",
       "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
       "desc": "🔬 A curated collection of 23,000+ agent skills for empirical research across 8 social science disciplines. | 精选 23,000+ AI Agent 技能库，覆盖8大社会科学学科的实证研究。CoPaper.AI 20分钟完成一篇可复现的规范实证论文，并支持用户上传 Skills。-- Maintained by CoPaper.A",
-      "stars": 5041,
+      "stars": 5108,
       "lang": "Stata",
       "topics": [
         "academic-research",
@@ -774,7 +785,36 @@
         "communication",
         "copaper"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
+      "archived": false,
+      "kind": "Skills"
+    },
+    {
+      "full_name": "NVIDIA/SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "desc": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent eva",
+      "stars": 4447,
+      "lang": "Python",
+      "topics": [
+        "agent-evaluation",
+        "agent-plugins",
+        "agent-security",
+        "agent-skills",
+        "agentic-ai",
+        "ai-agents"
+      ],
+      "pushed": "2026-11-23",
+      "archived": false,
+      "kind": "Skills"
+    },
+    {
+      "full_name": "expo/skills",
+      "url": "https://github.com/expo/skills",
+      "desc": "A collection of AI agent skills for working with Expo projects and Expo Application Services",
+      "stars": 4224,
+      "lang": "TypeScript",
+      "topics": [],
+      "pushed": "2026-11-21",
       "archived": false,
       "kind": "Skills"
     },
@@ -782,7 +822,7 @@
       "full_name": "AgenticResourceRegistry/AgenticResourceRegistry",
       "url": "https://github.com/AgenticResourceRegistry/AgenticResourceRegistry",
       "desc": "Share and discover coding agent resources across your team. Self-hosted, Apache 2.0, works with Claude Code, Kiro, Cursor, Codex, Pi and more.",
-      "stars": 4299,
+      "stars": 4169,
       "lang": "Python",
       "topics": [
         "agents",
@@ -797,21 +837,10 @@
       "kind": "Registry"
     },
     {
-      "full_name": "expo/skills",
-      "url": "https://github.com/expo/skills",
-      "desc": "A collection of AI agent skills for working with Expo projects and Expo Application Services",
-      "stars": 4168,
-      "lang": "Shell",
-      "topics": [],
-      "pushed": "2026-11-16",
-      "archived": false,
-      "kind": "Skills"
-    },
-    {
       "full_name": "samber/cc-skills-golang",
       "url": "https://github.com/samber/cc-skills-golang",
       "desc": "🧑‍🎨 A collection of Golang agentic skills that works",
-      "stars": 3869,
+      "stars": 3948,
       "lang": "Go",
       "topics": [
         "agent",
@@ -829,7 +858,7 @@
       "full_name": "bergside/awesome-design-skills",
       "url": "https://github.com/bergside/awesome-design-skills",
       "desc": "List of 67 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex, Cursor, and other AI tools",
-      "stars": 3679,
+      "stars": 3780,
       "lang": null,
       "topics": [
         "agent-skills",
@@ -847,7 +876,7 @@
       "full_name": "NeoLabHQ/context-engineering-kit",
       "url": "https://github.com/NeoLabHQ/context-engineering-kit",
       "desc": "Hand-crafted Claude Code Skills focused on improving agent results quality. Compatible with OpenCode, Cursor, Antigravity, Gemini CLI, and others. Includes CodeRabbit open-source alternative.",
-      "stars": 1832,
+      "stars": 1849,
       "lang": "TypeScript",
       "topics": [
         "agent",
@@ -865,10 +894,10 @@
       "full_name": "daymade/claude-code-skills",
       "url": "https://github.com/daymade/claude-code-skills",
       "desc": "Professional Claude Code skills marketplace featuring production-ready skills for enhanced development workflows.",
-      "stars": 1534,
+      "stars": 1544,
       "lang": "Python",
       "topics": [],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Marketplace"
     },
@@ -876,7 +905,7 @@
       "full_name": "data-goblin/power-bi-agentic-development",
       "url": "https://github.com/data-goblin/power-bi-agentic-development",
       "desc": "Power BI AI skills and Power BI agents for Claude Code and GitHub Copilot: a plugin marketplace of Power BI skills, subagents, and hooks for semantic models, DAX, TMDL, reports, and AI dashboards. Includes Microsoft Fabr",
-      "stars": 1095,
+      "stars": 1109,
       "lang": "C#",
       "topics": [
         "agentic-development",
@@ -886,36 +915,7 @@
         "business-intelligence",
         "claude"
       ],
-      "pushed": "2026-11-10",
-      "archived": false,
-      "kind": "Marketplace"
-    },
-    {
-      "full_name": "agentic-community/mcp-gateway-registry",
-      "url": "https://github.com/agentic-community/mcp-gateway-registry",
-      "desc": "Enterprise-ready MCP Gateway & Registry that centralizes AI development tools with secure OAuth authentication, dynamic tool discovery, and unified access for both autonomous AI agents and AI coding assistants. Transform",
-      "stars": 1052,
-      "lang": "Python",
-      "topics": [
-        "a2a",
-        "agentic-ai",
-        "agents",
-        "ans",
-        "documentdb",
-        "ecs"
-      ],
-      "pushed": "2026-11-16",
-      "archived": false,
-      "kind": "Registry"
-    },
-    {
-      "full_name": "numman-ali/n-skills",
-      "url": "https://github.com/numman-ali/n-skills",
-      "desc": "Curated plugin marketplace for AI agents - works with Claude Code, Codex, and openskills",
-      "stars": 1051,
-      "lang": "TypeScript",
-      "topics": [],
-      "pushed": "2026-09-12",
+      "pushed": "2026-11-21",
       "archived": false,
       "kind": "Marketplace"
     },
@@ -923,7 +923,7 @@
       "full_name": "skillmatic-ai/awesome-agent-skills",
       "url": "https://github.com/skillmatic-ai/awesome-agent-skills",
       "desc": "The definitive resource for Agent Skills - modular capabilities revolutionizing AI agent architecture",
-      "stars": 698,
+      "stars": 699,
       "lang": null,
       "topics": [
         "agent-skills",
@@ -941,7 +941,7 @@
       "full_name": "JackyST0/awesome-agent-skills",
       "url": "https://github.com/JackyST0/awesome-agent-skills",
       "desc": "🤖 精选的 AI Agent Skills 列表，适用于 Cursor、Claude Code、GitHub Copilot 等 AI 编程工具",
-      "stars": 669,
+      "stars": 670,
       "lang": "JavaScript",
       "topics": [
         "agent-skills",
@@ -951,7 +951,7 @@
         "claude",
         "copilot"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Meta"
     },
@@ -959,7 +959,7 @@
       "full_name": "kael-odin/awesome-academic-research-skills",
       "url": "https://github.com/kael-odin/awesome-academic-research-skills",
       "desc": "面向中文用户的学术论文与科研 Agent Skill 每日排行榜 · 自动搜索、过滤并排名 GitHub 上的 Claude Code / Codex / OpenCode 科研 Skill 仓库",
-      "stars": 216,
+      "stars": 229,
       "lang": "Python",
       "topics": [
         "academic-research",
@@ -969,7 +969,7 @@
         "awesome-list",
         "claude-code"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "OpenCode"
     }
@@ -979,7 +979,7 @@
       "full_name": "jnMetaCode/agency-agents-zh",
       "url": "https://github.com/jnMetaCode/agency-agents-zh",
       "desc": "🎭 277 个即插即用的 AI 专家角色 — 支持 Claude Code/Cursor/Copilot 等 20 种工具，覆盖工程/设计/营销/金融等 20 个部门。含 64 个中国市场原创智能体（小红书/抖音/微信/飞书/钉钉/Qt 上位机/机械设计）。搭配编排器 agency-orchestrator，一句话即可让多位专家按 DAG 自动协作。",
-      "stars": 22127,
+      "stars": 22277,
       "lang": "Shell",
       "topics": [
         "agency-orchestrator",
@@ -989,7 +989,7 @@
         "chinese",
         "claude"
       ],
-      "pushed": "2026-11-14",
+      "pushed": "2026-11-18",
       "archived": false,
       "kind": "Rules"
     },
@@ -997,7 +997,7 @@
       "full_name": "kajisho5/ffmpeg-skill",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "desc": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-      "stars": 6312,
+      "stars": 10131,
       "lang": "Python",
       "topics": [
         "agent-skills",
@@ -1007,7 +1007,7 @@
         "claude-code",
         "codex"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "MCP"
     },
@@ -1015,7 +1015,7 @@
       "full_name": "ciembor/agent-rules-books",
       "url": "https://github.com/ciembor/agent-rules-books",
       "desc": "AGENTS.md rules / skills for AI coding agents: Codex, Cursor & Claude Code. Inspired by Clean Code, Refactoring, DDD, Clean Architecture and DDIA programming books.",
-      "stars": 3290,
+      "stars": 3341,
       "lang": null,
       "topics": [
         "agent-rules",
@@ -1047,7 +1047,7 @@
       "full_name": "software-mansion/radon-ide",
       "url": "https://github.com/software-mansion/radon-ide",
       "desc": "VSCode/Cursor extension that turns your editor into a full featured IDE for React Native and Expo.",
-      "stars": 1724,
+      "stars": 1723,
       "lang": "TypeScript",
       "topics": [
         "expo",
@@ -1079,7 +1079,7 @@
       "full_name": "HoangNguyen0403/agent-skills-standard",
       "url": "https://github.com/HoangNguyen0403/agent-skills-standard",
       "desc": "A collection of Agent Skills Standard and Best Practice for Programming Languages, Frameworks that help our AI Agent follow best practies on frameworks and programming laguages",
-      "stars": 586,
+      "stars": 585,
       "lang": "TypeScript",
       "topics": [
         "agent-",
@@ -1089,7 +1089,7 @@
         "best-practices",
         "coding-standards"
       ],
-      "pushed": "2026-11-15",
+      "pushed": "2026-11-21",
       "archived": false,
       "kind": "Rules"
     },
@@ -1097,7 +1097,7 @@
       "full_name": "hanlulong/stata-mcp",
       "url": "https://github.com/hanlulong/stata-mcp",
       "desc": "Stata MCP Extension for VS Code, Cursor, and Antigravity IDE",
-      "stars": 527,
+      "stars": 530,
       "lang": "Python",
       "topics": [],
       "pushed": "2026-11-07",
@@ -1108,8 +1108,8 @@
       "full_name": "mhfed/vn-law-check",
       "url": "https://github.com/mhfed/vn-law-check",
       "desc": "Audit pháp lý website theo luật Việt Nam (BVDLCN 91/2025, TMĐT 122/2025, ANM 116/2025, AI 134/2025) cho Claude Code, Cursor, Copilot, Windsurf, Cline",
-      "stars": 506,
-      "lang": "Shell",
+      "stars": 512,
+      "lang": "Python",
       "topics": [
         "agent-md",
         "agent-skills",
@@ -1118,7 +1118,7 @@
         "claude-skills",
         "compliance"
       ],
-      "pushed": "2026-11-13",
+      "pushed": "2026-11-21",
       "archived": false,
       "kind": "Rules"
     },
@@ -1126,7 +1126,7 @@
       "full_name": "blazejkustra/react-compiler-marker",
       "url": "https://github.com/blazejkustra/react-compiler-marker",
       "desc": "Universal IDE extension that shows which React components are optimized by the React Compiler ✨",
-      "stars": 462,
+      "stars": 461,
       "lang": "TypeScript",
       "topics": [
         "cursor",
@@ -1162,7 +1162,7 @@
       "full_name": "yucezerey/turkish-anti-ai-skill",
       "url": "https://github.com/yucezerey/turkish-anti-ai-skill",
       "desc": "Türkçe metinlerdeki yapay zeka izlerini (AI slop, translationese, çeviri kokan cümle mimarisi ve TDK hatalarını) temizleyen Agent Skill ve Humanizer paketi.",
-      "stars": 325,
+      "stars": 331,
       "lang": "Python",
       "topics": [
         "agent-skills",
@@ -1180,7 +1180,7 @@
       "full_name": "tomlin7/biscuit",
       "url": "https://github.com/tomlin7/biscuit",
       "desc": "biscuit is a native, extensible, AI code editor. lightweight <20 mb in size. install and start using in seconds.",
-      "stars": 266,
+      "stars": 265,
       "lang": "Python",
       "topics": [
         "agents",
@@ -1190,7 +1190,7 @@
         "cursor",
         "debugger"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Extensions"
     },
@@ -1234,7 +1234,7 @@
       "full_name": "qczone/switch2idea",
       "url": "https://github.com/qczone/switch2idea",
       "desc": "A Cursor extension enabling smooth switching between Cursor and IDEA, with automatic cursor position sync and convenient shortcuts. Supports multiple JetBrains IDEs and enhances development workflow efficiency.",
-      "stars": 199,
+      "stars": 198,
       "lang": "TypeScript",
       "topics": [
         "cursor-plugin",
@@ -1263,7 +1263,7 @@
       "full_name": "GulajavaMinistudio/awesome-copilot-id",
       "url": "https://github.com/GulajavaMinistudio/awesome-copilot-id",
       "desc": "A curated collection of custom agents, skills, rules, and prompts for GitHub Copilot, Google Antigravity, OpenCode, ChatGPT Codex, and Oh My Pi. Tailored for Indonesian and International developers to streamline SDLC wor",
-      "stars": 94,
+      "stars": 95,
       "lang": "JavaScript",
       "topics": [
         "agent-skills",
@@ -1320,7 +1320,7 @@
         "cursor",
         "gemini"
       ],
-      "pushed": "2026-07-24",
+      "pushed": "2026-11-21",
       "archived": false,
       "kind": "Extensions"
     }
@@ -1330,7 +1330,7 @@
       "full_name": "github/awesome-copilot",
       "url": "https://github.com/github/awesome-copilot",
       "desc": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
-      "stars": 41212,
+      "stars": 41480,
       "lang": "JavaScript",
       "topics": [
         "agent-skills",
@@ -1340,7 +1340,7 @@
         "custom-agents",
         "github-copilot"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Meta"
     },
@@ -1348,7 +1348,7 @@
       "full_name": "nicepkg/aide",
       "url": "https://github.com/nicepkg/aide",
       "desc": "Conquer Any Code in VSCode: One-Click Comments, Conversions, UI-to-Code, and AI Batch Processing of Files! 在 VSCode 中征服任何代码：一键注释、转换、UI 图生成代码、AI 批量处理文件！💪",
-      "stars": 2683,
+      "stars": 2679,
       "lang": "TypeScript",
       "topics": [
         "agent",
@@ -1366,10 +1366,10 @@
       "full_name": "microsoft/hve-core",
       "url": "https://github.com/microsoft/hve-core",
       "desc": "A refined collection of Hypervelocity Engineering components (instructions, prompts, agents, and skills) to start your project off right, or upgrade your existing projects to get the most out of GitHub Copilot",
-      "stars": 1620,
+      "stars": 1629,
       "lang": "PowerShell",
       "topics": [],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Instructions"
     },
@@ -1377,7 +1377,7 @@
       "full_name": "specstoryai/getspecstory",
       "url": "https://github.com/specstoryai/getspecstory",
       "desc": "Install our local first extensions for your favorite AI IDE or Terminal Agent. Process your histories into reusable skills with Lore. Sync your conversations to the cloud. File issues and requests.",
-      "stars": 1374,
+      "stars": 1379,
       "lang": "Go",
       "topics": [
         "agent-skills",
@@ -1387,7 +1387,7 @@
         "claude-code",
         "claude-code-skills"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Extensions"
     },
@@ -1395,7 +1395,7 @@
       "full_name": "new-silvermoon/awesome-android-agent-skills",
       "url": "https://github.com/new-silvermoon/awesome-android-agent-skills",
       "desc": "A collection of standardized Agent Skills to teach GitHub Copilot, Claude, Gemini and Cursor about modern Android development (Kotlin, Jetpack Compose, etc.).",
-      "stars": 1006,
+      "stars": 1008,
       "lang": null,
       "topics": [],
       "pushed": "2026-07-27",
@@ -1406,7 +1406,7 @@
       "full_name": "Code-and-Sorts/awesome-copilot-agents",
       "url": "https://github.com/Code-and-Sorts/awesome-copilot-agents",
       "desc": "✨ A curated list of awesome GitHub instructions, prompt, skills, MCPs and agent markdown files for enhancing your GitHub Copilot AI experience.",
-      "stars": 595,
+      "stars": 599,
       "lang": "TypeScript",
       "topics": [
         "agent-skills",
@@ -1424,7 +1424,7 @@
       "full_name": "kesslernity/awesome-microsoft-copilot-prompts",
       "url": "https://github.com/kesslernity/awesome-microsoft-copilot-prompts",
       "desc": "The definitive Microsoft 365 Copilot prompt library for business teams. 573 prompts for Office apps, Copilot Studio, security operations, and enterprise deployment.",
-      "stars": 586,
+      "stars": 590,
       "lang": null,
       "topics": [
         "ai-productivity",
@@ -1434,7 +1434,7 @@
         "copilot-studio",
         "enterprise-ai"
       ],
-      "pushed": "2026-11-03",
+      "pushed": "2026-11-20",
       "archived": false,
       "kind": "Meta"
     },
@@ -1460,7 +1460,7 @@
       "full_name": "precygtrucqui1981/blender-ai-copilot-lab",
       "url": "https://github.com/precygtrucqui1981/blender-ai-copilot-lab",
       "desc": "An AI lab for Blender where manager–worker–reviewer agent teams run multi-step scene briefs as supervised experiments—a live task board, review findings, one correction attempt per blocked task, named undo, and a built-i",
-      "stars": 506,
+      "stars": 505,
       "lang": null,
       "topics": [
         "3d-automation",
@@ -1478,7 +1478,7 @@
       "full_name": "benzgasfuncring197110/blender-ai-copilot-bridge",
       "url": "https://github.com/benzgasfuncring197110/blender-ai-copilot-bridge",
       "desc": "An MCP bridge for Blender that exposes 27 supervised scene tools to OpenCode and any compatible client—authenticated Streamable HTTP on a local endpoint, with the visual chat studio and agent teams on the inside. · blend",
-      "stars": 491,
+      "stars": 492,
       "lang": null,
       "topics": [
         "3d-automation",
@@ -1514,7 +1514,7 @@
       "full_name": "cheaper-inference/OmniCopilot",
       "url": "https://github.com/cheaper-inference/OmniCopilot",
       "desc": "1200+ AI models in your GitHub Copilot Chat — free & forever free. VS Code extension powered by OmniRoute: 340+ providers (90+ free) — Kimi, Claude, GPT, Gemini, GLM, DeepSeek, Qwen — with agent mode, tool calling, visio",
-      "stars": 191,
+      "stars": 205,
       "lang": "TypeScript",
       "topics": [
         "ai",
@@ -1524,7 +1524,7 @@
         "language-models",
         "llm"
       ],
-      "pushed": "2026-11-15",
+      "pushed": "2026-11-20",
       "archived": false,
       "kind": "Extensions"
     },
@@ -1532,7 +1532,7 @@
       "full_name": "codegraph-ai/CodeGraph",
       "url": "https://github.com/codegraph-ai/CodeGraph",
       "desc": "CodeGraph builds a semantic graph of your codebase — functions, classes, imports, call chains — and exposes it through 42 MCP tools, 38 languages, a VS Code extension, and a persistent memory layer. AI agents get structu",
-      "stars": 158,
+      "stars": 168,
       "lang": "C",
       "topics": [
         "ai-coding",
@@ -1550,7 +1550,7 @@
       "full_name": "0xeb/windbg-agent",
       "url": "https://github.com/0xeb/windbg-agent",
       "desc": "WinDbg Copilot - Agentic Debugging extension",
-      "stars": 111,
+      "stars": 113,
       "lang": "C++",
       "topics": [],
       "pushed": "2026-07-19",
@@ -1582,7 +1582,7 @@
         "collaboration-tools",
         "copilot-chat"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Extensions"
     },
@@ -1610,7 +1610,7 @@
       "full_name": "blader/humanizer",
       "url": "https://github.com/blader/humanizer",
       "desc": "Agent skill that removes signs of AI-generated writing from text",
-      "stars": 69765,
+      "stars": 72668,
       "lang": "Python",
       "topics": [
         "agent-skills",
@@ -1620,15 +1620,33 @@
         "claude",
         "claude-code"
       ],
-      "pushed": "2026-11-10",
+      "pushed": "2026-11-19",
+      "archived": false,
+      "kind": "Skills"
+    },
+    {
+      "full_name": "K-Dense-AI/scientific-agent-skills",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "desc": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medici",
+      "stars": 58211,
+      "lang": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-scientist",
+        "bioinformatics",
+        "chemoinformatics",
+        "claude",
+        "claude-skills"
+      ],
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Skills"
     },
     {
       "full_name": "obsidianmd/obsidian-skills",
       "url": "https://github.com/obsidianmd/obsidian-skills",
-      "desc": "Agent skills for Obsidian. Teach your agent to use Obsidian CLI and open formats including Markdown, Bases, JSON Canvas.",
-      "stars": 52919,
+      "desc": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+      "stars": 53544,
       "lang": "Shell",
       "topics": [
         "agents",
@@ -1638,7 +1656,7 @@
         "claude",
         "claude-code"
       ],
-      "pushed": "2026-11-11",
+      "pushed": "2026-11-20",
       "archived": false,
       "kind": "Skills"
     },
@@ -1646,7 +1664,7 @@
       "full_name": "jeecgboot/JeecgBoot",
       "url": "https://github.com/jeecgboot/JeecgBoot",
       "desc": "一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程编排、MCP），兼容主流大模型",
-      "stars": 48497,
+      "stars": 48595,
       "lang": "Java",
       "topics": [
         "activiti",
@@ -1664,7 +1682,7 @@
       "full_name": "Imbad0202/academic-research-skills-codex",
       "url": "https://github.com/Imbad0202/academic-research-skills-codex",
       "desc": "Codex-native Academic Research Skills suite for human-in-the-loop academic research workflows",
-      "stars": 14636,
+      "stars": 14969,
       "lang": "Python",
       "topics": [
         "academic-pipeline",
@@ -1682,7 +1700,7 @@
       "full_name": "Galaxy-Dawn/claude-scholar",
       "url": "https://github.com/Galaxy-Dawn/claude-scholar",
       "desc": "Semi-automated research assistant for academic research and software development. Supports Claude Code, Codex CLI, Kimi Code CLI, and OpenCode across ideation, coding, experiments, writing, and publication.",
-      "stars": 6060,
+      "stars": 6093,
       "lang": "Python",
       "topics": [
         "academic-research",
@@ -1692,7 +1710,7 @@
         "codex-cli",
         "developer-tools"
       ],
-      "pushed": "2026-10-19",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Codex"
     },
@@ -1700,7 +1718,7 @@
       "full_name": "Nanako0129/sepia",
       "url": "https://github.com/Nanako0129/sepia",
       "desc": "De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Antigravity. Narrative-architecture repair for fiction, venue-matched rules ",
-      "stars": 3835,
+      "stars": 3940,
       "lang": "Python",
       "topics": [
         "agent-skills",
@@ -1718,7 +1736,7 @@
       "full_name": "Dailin521/codex-provider-sync",
       "url": "https://github.com/Dailin521/codex-provider-sync",
       "desc": "Synchronize Codex session provider metadata across rollout files and SQLite state.",
-      "stars": 3647,
+      "stars": 3651,
       "lang": "JavaScript",
       "topics": [
         "avalonia",
@@ -1736,7 +1754,7 @@
       "full_name": "runkids/skillshare",
       "url": "https://github.com/runkids/skillshare",
       "desc": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
-      "stars": 3176,
+      "stars": 3307,
       "lang": "Go",
       "topics": [
         "agent-plugins",
@@ -1746,7 +1764,7 @@
         "codex",
         "cross-machine-sync"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Codex CLI"
     },
@@ -1772,7 +1790,7 @@
       "full_name": "iFurySt/open-computer-use",
       "url": "https://github.com/iFurySt/open-computer-use",
       "desc": "👾 Open Computer Use – Open-Source Alternative to Codex Computer Use",
-      "stars": 2991,
+      "stars": 3053,
       "lang": "Swift",
       "topics": [
         "accessibility",
@@ -1782,7 +1800,7 @@
         "codex",
         "codex-computer-use"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Codex"
     },
@@ -1790,7 +1808,7 @@
       "full_name": "amElnagdy/delegate-skills",
       "url": "https://github.com/amElnagdy/delegate-skills",
       "desc": "Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer.",
-      "stars": 2609,
+      "stars": 2658,
       "lang": "JavaScript",
       "topics": [
         "agent-skills",
@@ -1808,7 +1826,7 @@
       "full_name": "HUANGCHIHHUNGLeo/claude-real-video",
       "url": "https://github.com/HUANGCHIHHUNGLeo/claude-real-video",
       "desc": "Let Claude (or any LLM) actually watch a video — scene-aware, deduplicated frames + transcript, from a URL or local file. Runs locally, MIT.",
-      "stars": 2320,
+      "stars": 2339,
       "lang": "Python",
       "topics": [
         "claude",
@@ -1818,33 +1836,15 @@
         "codex-cli",
         "ffmpeg"
       ],
-      "pushed": "2026-10-23",
+      "pushed": "2026-11-20",
       "archived": false,
       "kind": "Codex"
-    },
-    {
-      "full_name": "hashgraph-online/awesome-ai-plugins",
-      "url": "https://github.com/hashgraph-online/awesome-ai-plugins",
-      "desc": "A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh My Pi, Grok, OpenCodek DSH, Kimi and More. https://hol.org/plugins",
-      "stars": 1052,
-      "lang": "Python",
-      "topics": [
-        "ai-assistant",
-        "ai-plugin",
-        "awesome",
-        "awesome-list",
-        "best-ai-plugins",
-        "best-antigravity-plugins"
-      ],
-      "pushed": "2026-11-16",
-      "archived": false,
-      "kind": "Extensions"
     },
     {
       "full_name": "ChatCut-Inc/agent-plugin",
       "url": "https://github.com/ChatCut-Inc/agent-plugin",
       "desc": "AI video editor for agents. ChatCut plugin and MCP server for Codex, ChatGPT, Claude Code, Cursor, Grok, Gemini CLI, WorkBuddy, Doubao Work and Qwen Work: edit your own footage by chatting, add captions and subtitles, re",
-      "stars": 1048,
+      "stars": 1089,
       "lang": "JavaScript",
       "topics": [
         "agent-skills",
@@ -1854,15 +1854,33 @@
         "claude-code",
         "codex"
       ],
-      "pushed": "2026-11-13",
+      "pushed": "2026-11-18",
       "archived": false,
       "kind": "Codex CLI"
+    },
+    {
+      "full_name": "hashgraph-online/awesome-ai-plugins",
+      "url": "https://github.com/hashgraph-online/awesome-ai-plugins",
+      "desc": "A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh My Pi, Grok, OpenCodek DSH, Kimi and More. https://hol.org/plugins",
+      "stars": 1076,
+      "lang": "Python",
+      "topics": [
+        "ai-assistant",
+        "ai-plugin",
+        "awesome",
+        "awesome-list",
+        "best-ai-plugins",
+        "best-antigravity-plugins"
+      ],
+      "pushed": "2026-11-23",
+      "archived": false,
+      "kind": "Extensions"
     },
     {
       "full_name": "agent-sh/agentsys",
       "url": "https://github.com/agent-sh/agentsys",
       "desc": "AI writes code. This automates everything else · 24 plugins · 49 agents · 44 skills · for Claude Code, OpenCode, Codex, Cursor, Kiro.",
-      "stars": 1018,
+      "stars": 1019,
       "lang": "JavaScript",
       "topics": [
         "agent",
@@ -1877,20 +1895,20 @@
       "kind": "Codex CLI"
     },
     {
-      "full_name": "pulseaiclub/phi",
-      "url": "https://github.com/pulseaiclub/phi",
-      "desc": "A fast coding agent, rpc plugin, sub-agents, sloppy edits, and mcp",
-      "stars": 1005,
-      "lang": "Go",
+      "full_name": "persiyanov/herdr-reviewr",
+      "url": "https://github.com/persiyanov/herdr-reviewr",
+      "desc": "Review your agent's diff in a terminal pane and send comments back to Claude Code, Codex, OpenCode or Pi. A herdr plugin.",
+      "stars": 1017,
+      "lang": "Rust",
       "topics": [
-        "ai-agent",
+        "agentic-coding",
+        "ai-agents",
+        "claude-code",
         "cli",
-        "codex",
-        "coding-agent",
-        "dsh-plugin",
-        "go"
+        "code-review",
+        "code-review-tool"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-21",
       "archived": false,
       "kind": "Codex CLI"
     },
@@ -1902,6 +1920,24 @@
       "lang": "Rust",
       "topics": [],
       "pushed": "2025-08-08",
+      "archived": false,
+      "kind": "Extensions"
+    },
+    {
+      "full_name": "ShawTim/gemini-app2api",
+      "url": "https://github.com/ShawTim/gemini-app2api",
+      "desc": "Zero-dependency native Gemini HTTP/2 gateway & in-process Pi extension (pi-gemini-app) connecting Gemini subscriptions to OpenAI-compatible coding agents (Codex, Pi, OpenCode) with multi-account pooling.",
+      "stars": 103,
+      "lang": "JavaScript",
+      "topics": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "dsh",
+        "gemini",
+        "gemini-carbon"
+      ],
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Extensions"
     },
@@ -1920,7 +1956,7 @@
       "full_name": "ClaudeCodeUsage/ClaudeCodeUsage",
       "url": "https://github.com/ClaudeCodeUsage/ClaudeCodeUsage",
       "desc": "VS Code extension for local Claude Code and OpenAI Codex token usage, cache, quotas, and API-equivalent cost insights.",
-      "stars": 75,
+      "stars": 76,
       "lang": "TypeScript",
       "topics": [
         "claude-code",
@@ -1971,28 +2007,10 @@
   ],
   "gemini-cli": [
     {
-      "full_name": "alchaincyf/nuwa-skill",
-      "url": "https://github.com/alchaincyf/nuwa-skill",
-      "desc": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
-      "stars": 38409,
-      "lang": "Python",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "claude-code-skills",
-        "claude-skills",
-        "codex"
-      ],
-      "pushed": "2026-11-15",
-      "archived": false,
-      "kind": "Gemini CLI"
-    },
-    {
       "full_name": "yetone/magpie",
       "url": "https://github.com/yetone/magpie",
       "desc": "Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.",
-      "stars": 37494,
+      "stars": 40424,
       "lang": "Go",
       "topics": [
         "claude-code",
@@ -2002,7 +2020,25 @@
         "llm",
         "macos"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
+      "archived": false,
+      "kind": "Gemini CLI"
+    },
+    {
+      "full_name": "alchaincyf/nuwa-skill",
+      "url": "https://github.com/alchaincyf/nuwa-skill",
+      "desc": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
+      "stars": 38885,
+      "lang": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "claude-code-skills",
+        "claude-skills",
+        "codex"
+      ],
+      "pushed": "2026-11-21",
       "archived": false,
       "kind": "Gemini CLI"
     },
@@ -2010,7 +2046,7 @@
       "full_name": "mukul975/Anthropic-Cybersecurity-Skills",
       "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
       "desc": "817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub",
-      "stars": 36234,
+      "stars": 36626,
       "lang": "Python",
       "topics": [
         "ai-agents",
@@ -2028,7 +2064,7 @@
       "full_name": "iOfficeAI/AionUi",
       "url": "https://github.com/iOfficeAI/AionUi",
       "desc": "Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up｜Star if you like it!",
-      "stars": 34320,
+      "stars": 34458,
       "lang": "TypeScript",
       "topics": [
         "acp",
@@ -2046,7 +2082,7 @@
       "full_name": "decolua/9router",
       "url": "https://github.com/decolua/9router",
       "desc": "Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.",
-      "stars": 32509,
+      "stars": 32789,
       "lang": "JavaScript",
       "topics": [
         "ai-agents",
@@ -2056,7 +2092,7 @@
         "claude",
         "claude-code"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Gemini CLI"
     },
@@ -2064,7 +2100,7 @@
       "full_name": "teng-lin/notebooklm-py",
       "url": "https://github.com/teng-lin/notebooklm-py",
       "desc": "Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to Gemini Notebook's features—including capabilities the web UI doesn't expose—via Python, CLI, and AI agents like Claude Code,",
-      "stars": 20252,
+      "stars": 20352,
       "lang": "Python",
       "topics": [
         "agentic-skill",
@@ -2074,15 +2110,33 @@
         "gemini-notebook-skill",
         "google-notebooklm"
       ],
-      "pushed": "2026-11-15",
+      "pushed": "2026-11-22",
       "archived": false,
       "kind": "Skills"
+    },
+    {
+      "full_name": "tonhowtf/omniget",
+      "url": "https://github.com/tonhowtf/omniget",
+      "desc": "Local MCP server that lets Claude Code, Codex, Cursor and Gemini CLI use your own computer and your own logged-in accounts: chats, feeds, browser, files and downloads. Also a downloader for video, music and the courses y",
+      "stars": 14579,
+      "lang": "Rust",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex-cli",
+        "coding-agent",
+        "course-downloader",
+        "cursor"
+      ],
+      "pushed": "2026-11-20",
+      "archived": false,
+      "kind": "Gemini CLI"
     },
     {
       "full_name": "Wei-Shaw/claude-relay-service",
       "url": "https://github.com/Wei-Shaw/claude-relay-service",
       "desc": "CRS-自建Claude Code镜像，一站式开源中转服务，让 Claude、OpenAI、Gemini、Droid 订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
-      "stars": 12812,
+      "stars": 12826,
       "lang": "JavaScript",
       "topics": [
         "claude",
@@ -2092,7 +2146,7 @@
         "codex-cli",
         "crs"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Gemini CLI"
     },
@@ -2100,7 +2154,7 @@
       "full_name": "zilliztech/claude-context",
       "url": "https://github.com/zilliztech/claude-context",
       "desc": "Code search MCP for Claude Code. Make entire codebase the context for any coding agent.",
-      "stars": 12694,
+      "stars": 12722,
       "lang": "TypeScript",
       "topics": [
         "agent",
@@ -2115,31 +2169,13 @@
       "kind": "Gemini CLI"
     },
     {
-      "full_name": "alchaincyf/zhangxuefeng-skill",
-      "url": "https://github.com/alchaincyf/zhangxuefeng-skill",
-      "desc": "张雪峰.skill — 张雪峰的认知操作系统。高考志愿/考研/职业规划的实战思维框架。由女娲.skill生成。",
-      "stars": 10787,
-      "lang": null,
-      "topics": [
-        "agent-skills",
-        "career-planning",
-        "claude-code",
-        "claude-code-skills",
-        "claude-skills",
-        "codex"
-      ],
-      "pushed": "2026-10-13",
-      "archived": false,
-      "kind": "Gemini CLI"
-    },
-    {
       "full_name": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "stars": 9629,
+      "stars": 12184,
       "lang": "TypeScript",
       "topics": [],
-      "pushed": "2026-08-17",
+      "pushed": "2026-11-20",
       "archived": false,
       "kind": "Skills"
     },
@@ -2147,7 +2183,7 @@
       "full_name": "jnMetaCode/superpowers-zh",
       "url": "https://github.com/jnMetaCode/superpowers-zh",
       "desc": "🦸 AI 编程超能力 · 中文增强版 — superpowers（250k+ ⭐）完整汉化 + 4 个中国原创 skills，让 Claude Code / Copilot CLI / Hermes Agent / Cursor / Windsurf / Kiro / Gemini CLI / Qoder 等 26 款 AI 编程工具真正会干活",
-      "stars": 8548,
+      "stars": 8585,
       "lang": "JavaScript",
       "topics": [
         "agent-skills",
@@ -2165,7 +2201,7 @@
       "full_name": "Prat011/awesome-llm-skills",
       "url": "https://github.com/Prat011/awesome-llm-skills",
       "desc": "A curated list of awesome LLM and AI Agent Skills, resources and tools for customising AI Agent workflows - that works with Claude Code, Codex, Gemini CLI and your custom AI Agents",
-      "stars": 1866,
+      "stars": 1879,
       "lang": "Python",
       "topics": [
         "anthropic",
@@ -2183,10 +2219,10 @@
       "full_name": "bradAGI/awesome-cli-coding-agents",
       "url": "https://github.com/bradAGI/awesome-cli-coding-agents",
       "desc": "Curated directory of terminal-native AI coding agents and the harnesses that orchestrate them. Covers open-source tools (Pi, OpenCode, Aider, Goose), platform agents (Claude Code, Codex, Gemini CLI), parallel runners, au",
-      "stars": 1483,
+      "stars": 1495,
       "lang": "Python",
       "topics": [],
-      "pushed": "2026-11-09",
+      "pushed": "2026-11-20",
       "archived": false,
       "kind": "Meta"
     },
@@ -2194,7 +2230,7 @@
       "full_name": "gemini-cli-extensions/security",
       "url": "https://github.com/gemini-cli-extensions/security",
       "desc": "Google's Security extension for the Gemini CLI that finds vulnerabilities in your code changes and pull requests.",
-      "stars": 796,
+      "stars": 794,
       "lang": "TypeScript",
       "topics": [
         "gemini",
@@ -2211,7 +2247,7 @@
       "full_name": "Piebald-AI/awesome-gemini-cli",
       "url": "https://github.com/Piebald-AI/awesome-gemini-cli",
       "desc": "A curated list of awesome tools, extensions, and resources for Gemini CLI.",
-      "stars": 629,
+      "stars": 658,
       "lang": null,
       "topics": [
         "awesome",
@@ -2221,7 +2257,7 @@
         "gemini",
         "gemini-api"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Extensions"
     },
@@ -2229,7 +2265,7 @@
       "full_name": "gemini-cli-extensions/code-review",
       "url": "https://github.com/gemini-cli-extensions/code-review",
       "desc": "Google's Code Review extension for the Gemini CLI that reviews your code changes",
-      "stars": 534,
+      "stars": 537,
       "lang": null,
       "topics": [
         "gemini",
@@ -2244,7 +2280,7 @@
       "full_name": "gemini-cli-extensions/stitch",
       "url": "https://github.com/gemini-cli-extensions/stitch",
       "desc": "The Stitch extension for Gemini CLI enables you to interact with the Stitch MCP server using natural language commands. ",
-      "stars": 485,
+      "stars": 486,
       "lang": null,
       "topics": [
         "gemini-cli",
@@ -2262,7 +2298,7 @@
       "full_name": "galdawave/pickle-rick-extension",
       "url": "https://github.com/galdawave/pickle-rick-extension",
       "desc": "This extension transforms the Gemini CLI into \"Pickle Rick,\" a hyper-intelligent, arrogant, yet extremely competent  engineering persona. It enforces a rigid, iterative software development lifecycle through continuous A",
-      "stars": 451,
+      "stars": 452,
       "lang": "TypeScript",
       "topics": [
         "ai",
@@ -2278,7 +2314,7 @@
       "full_name": "gemini-cli-extensions/jules",
       "url": "https://github.com/gemini-cli-extensions/jules",
       "desc": "A Gemini CLI extension that allows you to use the Gemini CLI to orchestrate the Jules asynchronous agent to perform coding tasks like bug fixing, refactoring, and dependency updates.",
-      "stars": 412,
+      "stars": 413,
       "lang": "JavaScript",
       "topics": [
         "gemini",
@@ -2306,7 +2342,7 @@
       "full_name": "zszszszsz/.config",
       "url": "https://github.com/zszszszsz/.config",
       "desc": "# # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CONFIG_TARGET_sunxi is not set # CONFIG_TARGET_apm821xx is not set # CONFIG_TARGET_ath25 is not set CON",
-      "stars": 372,
+      "stars": 371,
       "lang": "Shell",
       "topics": [],
       "pushed": "2023-10-05",
@@ -2317,7 +2353,7 @@
       "full_name": "gemini-cli-extensions/ralph",
       "url": "https://github.com/gemini-cli-extensions/ralph",
       "desc": "Gemini CLI extension for Ralph loops",
-      "stars": 327,
+      "stars": 326,
       "lang": "Shell",
       "topics": [
         "cli",
@@ -2332,10 +2368,28 @@
       "kind": "Extensions"
     },
     {
+      "full_name": "yiheng8023/antigravity-chinese",
+      "url": "https://github.com/yiheng8023/antigravity-chinese",
+      "desc": "Google Antigravity 全生态中文本地化套件 | Universal Chinese localization suite for Google Antigravity ecosystem (Desktop 2.0, IDE & Extensions, CLI, Plugins).",
+      "stars": 265,
+      "lang": "JavaScript",
+      "topics": [
+        "ai-agent",
+        "antigravity",
+        "antigravity-ide",
+        "chinese",
+        "electron",
+        "electron-patch"
+      ],
+      "pushed": "2026-11-23",
+      "archived": false,
+      "kind": "Extensions"
+    },
+    {
       "full_name": "seb1n/awesome-ai-agent-skills",
       "url": "https://github.com/seb1n/awesome-ai-agent-skills",
       "desc": "103 ready-to-use AI agent skills for Claude Code, OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, and other Agent Skills-compatible tools. Complete SKILL.md workflows—not a link directory.",
-      "stars": 257,
+      "stars": 261,
       "lang": "Python",
       "topics": [
         "agent-skills",
@@ -2350,21 +2404,10 @@
       "kind": "Meta"
     },
     {
-      "full_name": "jduncan-rva/skill-porter",
-      "url": "https://github.com/jduncan-rva/skill-porter",
-      "desc": "Universal tool to convert Claude Code skills to Gemini CLI extensions and vice versa",
-      "stars": 193,
-      "lang": "JavaScript",
-      "topics": [],
-      "pushed": "2025-12-02",
-      "archived": false,
-      "kind": "Extensions"
-    },
-    {
       "full_name": "GoekeLab/awesome-genomic-skills",
       "url": "https://github.com/GoekeLab/awesome-genomic-skills",
       "desc": "A curated list of awesome genomics and bioinformatics agentic skills, MCPs and benchmarks for Claude Code, Copilot, Codex, Cursor, Gemini CLI, etc",
-      "stars": 134,
+      "stars": 137,
       "lang": null,
       "topics": [],
       "pushed": "2026-09-22",
@@ -2375,7 +2418,7 @@
       "full_name": "JosephHampton/awesome-gemini-cli-subagents",
       "url": "https://github.com/JosephHampton/awesome-gemini-cli-subagents",
       "desc": "81 production-ready subagents for Gemini CLI and Antigravity CLI: code review, security, testing, DevOps, data/AI and language experts. One-line install, validated in CI.",
-      "stars": 112,
+      "stars": 124,
       "lang": "Shell",
       "topics": [
         "agentic-ai",
@@ -2385,7 +2428,7 @@
         "ai-agents",
         "antigravity"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-19",
       "archived": false,
       "kind": "Meta"
     },
@@ -2393,10 +2436,10 @@
       "full_name": "Piebald-AI/awesome-gemini-cli-extensions",
       "url": "https://github.com/Piebald-AI/awesome-gemini-cli-extensions",
       "desc": "A curated list of awesome Gemini CLI extensions.",
-      "stars": 111,
+      "stars": 120,
       "lang": null,
       "topics": [],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Meta"
     },
@@ -2404,7 +2447,7 @@
       "full_name": "gmh5225/awesome-skills",
       "url": "https://github.com/gmh5225/awesome-skills",
       "desc": "A curated list of Agent Skills, resources, and tools for AI coding agents like Claude Code, Codex, Gemini CLI, GitHub Copilot, and more.",
-      "stars": 98,
+      "stars": 100,
       "lang": null,
       "topics": [
         "ai-agents",
@@ -2421,7 +2464,7 @@
       "full_name": "YishenTu/claudian",
       "url": "https://github.com/YishenTu/claudian",
       "desc": "An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault.",
-      "stars": 16005,
+      "stars": 16059,
       "lang": "TypeScript",
       "topics": [
         "claude-code",
@@ -2431,7 +2474,7 @@
         "ide",
         "obsidian"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "OpenCode"
     },
@@ -2439,7 +2482,7 @@
       "full_name": "awesome-opencode/awesome-opencode",
       "url": "https://github.com/awesome-opencode/awesome-opencode",
       "desc": "A curated list of awesome plugins, themes, agents, projects, and resources for https://opencode.ai",
-      "stars": 11010,
+      "stars": 11086,
       "lang": "JavaScript",
       "topics": [],
       "pushed": "2026-11-13",
@@ -2450,7 +2493,7 @@
       "full_name": "intellectronica/ruler",
       "url": "https://github.com/intellectronica/ruler",
       "desc": "Ruler — apply the same rules to all coding agents",
-      "stars": 2974,
+      "stars": 2998,
       "lang": "TypeScript",
       "topics": [
         "agents",
@@ -2460,7 +2503,7 @@
         "codex",
         "cursor"
       ],
-      "pushed": "2026-11-14",
+      "pushed": "2026-11-22",
       "archived": false,
       "kind": "Windsurf"
     },
@@ -2468,7 +2511,7 @@
       "full_name": "andyrewlee/awesome-agent-orchestrators",
       "url": "https://github.com/andyrewlee/awesome-agent-orchestrators",
       "desc": "List of agent orchestrators",
-      "stars": 2440,
+      "stars": 2478,
       "lang": null,
       "topics": [
         "agent-coordination",
@@ -2478,7 +2521,7 @@
         "ai-agents",
         "ai-coding"
       ],
-      "pushed": "2026-11-15",
+      "pushed": "2026-11-20",
       "archived": false,
       "kind": "OpenCode"
     },
@@ -2486,7 +2529,7 @@
       "full_name": "GreatScottyMac/RooFlow",
       "url": "https://github.com/GreatScottyMac/RooFlow",
       "desc": "RooFlow - Enhanced Memory Bank System with ☢️Footgun Power☢️  Next-gen Memory Bank system with five integrated modes and system-level customization. Uses Roo Code's experimental \"Footgun\" feature for deep AI assistant cu",
-      "stars": 1247,
+      "stars": 1258,
       "lang": "Python",
       "topics": [],
       "pushed": "2025-06-18",
@@ -2497,7 +2540,7 @@
       "full_name": "instructa/ai-prompts",
       "url": "https://github.com/instructa/ai-prompts",
       "desc": "Curated AI Prompts for Cursor Rules, Cline, Windsurf and Github Copilot",
-      "stars": 1102,
+      "stars": 1103,
       "lang": "JavaScript",
       "topics": [
         "agent",
@@ -2507,7 +2550,7 @@
         "copilot",
         "cursor"
       ],
-      "pushed": "2026-10-17",
+      "pushed": "2026-11-22",
       "archived": false,
       "kind": "Windsurf"
     },
@@ -2515,7 +2558,7 @@
       "full_name": "Bhartendu-Kumar/rules_template",
       "url": "https://github.com/Bhartendu-Kumar/rules_template",
       "desc": "If using CLINE/RooCode/Cursor/Windsurf Setup these rules. Usable for newbies riding AI wave and experienced folks both . Combines: (1) Memory,(2) Reasoning into subtasks (3) Prompts for best practices.",
-      "stars": 1058,
+      "stars": 1054,
       "lang": null,
       "topics": [],
       "pushed": "2025-07-17",
@@ -2526,7 +2569,7 @@
       "full_name": "pathintegral-institute/mcpm.sh",
       "url": "https://github.com/pathintegral-institute/mcpm.sh",
       "desc": "CLI MCP package manager & registry for all platforms and all clients. Search & configure MCP servers. Advanced Router & Profile features.",
-      "stars": 1023,
+      "stars": 1027,
       "lang": "Python",
       "topics": [
         "ai",
@@ -2536,7 +2579,7 @@
         "continue",
         "cursor"
       ],
-      "pushed": "2026-11-04",
+      "pushed": "2026-11-17",
       "archived": false,
       "kind": "Cline"
     },
@@ -2544,7 +2587,7 @@
       "full_name": "perrypixel/10x-Tool-Calls",
       "url": "https://github.com/perrypixel/10x-Tool-Calls",
       "desc": "10x-Tool-Calls is a lightweight rules file designed to help you maximize the value of your monthly AI coding tool calls, enabling you to get more done with fewer requests.",
-      "stars": 853,
+      "stars": 852,
       "lang": "Python",
       "topics": [
         "ai",
@@ -2560,7 +2603,7 @@
       "full_name": "infragate/capa",
       "url": "https://github.com/infragate/capa",
       "desc": "One capabilities.yaml wires skills, tools, rules, sub-agents, MCP servers, and plugins into Cursor, Claude Code, Codex, Windsurf, GitHub Copilot, and 30+ other AI coding agents",
-      "stars": 747,
+      "stars": 684,
       "lang": "TypeScript",
       "topics": [
         "agentic-workflow",
@@ -2570,7 +2613,7 @@
         "mcp-server",
         "package-manager"
       ],
-      "pushed": "2026-11-07",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Windsurf"
     },
@@ -2578,7 +2621,7 @@
       "full_name": "evanca/flutter-ai-rules",
       "url": "https://github.com/evanca/flutter-ai-rules",
       "desc": "Flutter AI Skills and Rules for Claude, Codex, Cursor, and Other AI-Powered IDEs",
-      "stars": 671,
+      "stars": 675,
       "lang": "Shell",
       "topics": [
         "ai",
@@ -2596,7 +2639,7 @@
       "full_name": "WoJiSama/skill-based-architecture",
       "url": "https://github.com/WoJiSama/skill-based-architecture",
       "desc": "A meta-skill that produces skills. Point it at any codebase and it distills the project's rules, workflows, and hard-won lessons into a dedicated skills/<name>/ directory — a project skill that becomes the single source ",
-      "stars": 625,
+      "stars": 627,
       "lang": "Shell",
       "topics": [
         "agent",
@@ -2664,19 +2707,20 @@
       "kind": "Aider"
     },
     {
-      "full_name": "fjb040911/ai-rules",
-      "url": "https://github.com/fjb040911/ai-rules",
-      "desc": "ai-rules is a governance framework designed to solve \"Architectural Decay\" in AI-driven development. It forces AI Agents (Cursor, Windsurf, Copilot) to respect your project's boundaries, UI libraries, and design patterns",
-      "stars": 423,
+      "full_name": "Omnls/system-prompts-and-models-of-ai-tools-chinese",
+      "url": "https://github.com/Omnls/system-prompts-and-models-of-ai-tools-chinese",
+      "desc": "AI编程工具中文提示词合集，包含Cursor、Antigravity、VSCode Agent等多种AI编程工具的提示词，为中文开发者提供AI辅助编程参考资源。持续更新中文编程Rules和最新AI编程提示词。",
+      "stars": 425,
       "lang": "JavaScript",
       "topics": [
-        "ai-code-review",
-        "ai-coding",
-        "code-review",
-        "code-rules",
-        "repair-prompt"
+        "antigravity",
+        "claude-code",
+        "cursor",
+        "doubao",
+        "github-copilot",
+        "kiro"
       ],
-      "pushed": "2026-10-10",
+      "pushed": "2026-08-06",
       "archived": false,
       "kind": "Windsurf"
     },
@@ -2713,7 +2757,7 @@
       "full_name": "priyankark/lighthouse-mcp",
       "url": "https://github.com/priyankark/lighthouse-mcp",
       "desc": "Allows AI assistants such as Amp/Cline/Cursor/Claude Code/Codex/GitHub Copilot to use Google's lighthouse tool to measure perf metrics for your webpage. You can then run an agentic loop and get the assistants to optimize",
-      "stars": 219,
+      "stars": 220,
       "lang": "TypeScript",
       "topics": [
         "audit-webpage-ai",
@@ -2739,7 +2783,7 @@
         "clean-architecture",
         "development-workflow"
       ],
-      "pushed": "2026-09-03",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Roo Code"
     },
@@ -2762,7 +2806,7 @@
       "full_name": "makoMakoGo/fish-claude",
       "url": "https://github.com/makoMakoGo/fish-claude",
       "desc": "Fish's custom settings and tools about claude code, codex, oh-my-pi etc ",
-      "stars": 173,
+      "stars": 172,
       "lang": "Python",
       "topics": [
         "agent",
@@ -2801,7 +2845,7 @@
         "devtools",
         "llm"
       ],
-      "pushed": "2026-11-15",
+      "pushed": "2026-11-22",
       "archived": false,
       "kind": "Cline"
     },
@@ -2829,13 +2873,13 @@
       "full_name": "punkpeye/awesome-mcp-servers",
       "url": "https://github.com/punkpeye/awesome-mcp-servers",
       "desc": "A collection of MCP servers.",
-      "stars": 97761,
+      "stars": 98421,
       "lang": null,
       "topics": [
         "ai",
         "mcp"
       ],
-      "pushed": "2026-11-06",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Meta"
     },
@@ -2843,10 +2887,10 @@
       "full_name": "modelcontextprotocol/servers",
       "url": "https://github.com/modelcontextprotocol/servers",
       "desc": "Model Context Protocol Reference Servers",
-      "stars": 92045,
+      "stars": 92190,
       "lang": "TypeScript",
       "topics": [],
-      "pushed": "2026-11-12",
+      "pushed": "2026-11-19",
       "archived": false,
       "kind": "MCP servers"
     },
@@ -2854,7 +2898,7 @@
       "full_name": "headroomlabs-ai/headroom",
       "url": "https://github.com/headroomlabs-ai/headroom",
       "desc": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
-      "stars": 79813,
+      "stars": 80648,
       "lang": "Python",
       "topics": [
         "agent",
@@ -2864,7 +2908,7 @@
         "compression",
         "context-engineering"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "MCP"
     },
@@ -2872,7 +2916,7 @@
       "full_name": "upstash/context7",
       "url": "https://github.com/upstash/context7",
       "desc": "Context7 Platform -- Up-to-date docs for AI agents",
-      "stars": 64916,
+      "stars": 65334,
       "lang": "TypeScript",
       "topics": [
         "llm",
@@ -2880,7 +2924,7 @@
         "mcp-server",
         "vibe-coding"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "MCP servers"
     },
@@ -2888,7 +2932,7 @@
       "full_name": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "desc": "Chrome DevTools for coding agents",
-      "stars": 57503,
+      "stars": 58996,
       "lang": "TypeScript",
       "topics": [
         "browser",
@@ -2898,7 +2942,7 @@
         "devtools",
         "mcp"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "MCP servers"
     },
@@ -2906,7 +2950,7 @@
       "full_name": "DeusData/codebase-memory-mcp",
       "url": "https://github.com/DeusData/codebase-memory-mcp",
       "desc": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
-      "stars": 48720,
+      "stars": 49075,
       "lang": "C",
       "topics": [
         "aider",
@@ -2916,7 +2960,7 @@
         "code-intelligence",
         "codex"
       ],
-      "pushed": "2026-11-14",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "MCP"
     },
@@ -2924,7 +2968,7 @@
       "full_name": "modelcontextprotocol/python-sdk",
       "url": "https://github.com/modelcontextprotocol/python-sdk",
       "desc": "The official Python SDK for Model Context Protocol servers and clients",
-      "stars": 24871,
+      "stars": 24947,
       "lang": "Python",
       "topics": [
         "mcp",
@@ -2932,7 +2976,7 @@
         "mcp-server",
         "python"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-17",
       "archived": false,
       "kind": "MCP servers"
     },
@@ -2940,7 +2984,7 @@
       "full_name": "CoplayDev/unity-mcp",
       "url": "https://github.com/CoplayDev/unity-mcp",
       "desc": "Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity.",
-      "stars": 16008,
+      "stars": 16137,
       "lang": "C#",
       "topics": [
         "ai",
@@ -2950,7 +2994,7 @@
         "copilot",
         "cursor"
       ],
-      "pushed": "2026-11-14",
+      "pushed": "2026-11-17",
       "archived": false,
       "kind": "MCP"
     },
@@ -2958,7 +3002,7 @@
       "full_name": "modelcontextprotocol/typescript-sdk",
       "url": "https://github.com/modelcontextprotocol/typescript-sdk",
       "desc": "The official TypeScript SDK for Model Context Protocol servers and clients",
-      "stars": 13773,
+      "stars": 13812,
       "lang": "TypeScript",
       "topics": [
         "mcp",
@@ -2966,7 +3010,7 @@
         "mcp-server",
         "typescript"
       ],
-      "pushed": "2026-11-10",
+      "pushed": "2026-11-19",
       "archived": false,
       "kind": "MCP servers"
     },
@@ -2974,7 +3018,7 @@
       "full_name": "hangwin/mcp-chrome",
       "url": "https://github.com/hangwin/mcp-chrome",
       "desc": "Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes your Chrome browser functionality to AI assistants like Claude, enabling complex browser automation, content analysis, and se",
-      "stars": 12546,
+      "stars": 12558,
       "lang": "TypeScript",
       "topics": [],
       "pushed": "2026-01-06",
@@ -3003,7 +3047,7 @@
       "full_name": "yzfly/Awesome-MCP-ZH",
       "url": "https://github.com/yzfly/Awesome-MCP-ZH",
       "desc": "MCP 资源精选， MCP指南，Claude MCP，MCP Servers, MCP Clients",
-      "stars": 7838,
+      "stars": 7862,
       "lang": null,
       "topics": [
         "claude",
@@ -3021,13 +3065,13 @@
       "full_name": "modelcontextprotocol/registry",
       "url": "https://github.com/modelcontextprotocol/registry",
       "desc": "A community driven registry service for Model Context Protocol (MCP) servers.",
-      "stars": 7469,
+      "stars": 7493,
       "lang": "Go",
       "topics": [
         "mcp",
         "mcp-servers"
       ],
-      "pushed": "2026-11-13",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "MCP servers"
     },
@@ -3052,7 +3096,7 @@
       "full_name": "getsentry/MobileBuildMCP",
       "url": "https://github.com/getsentry/MobileBuildMCP",
       "desc": "A Model Context Protocol (MCP) server and CLI that provides tools for agent use when working on iOS and macOS projects.",
-      "stars": 6578,
+      "stars": 6598,
       "lang": "TypeScript",
       "topics": [
         "mcp",
@@ -3062,7 +3106,7 @@
         "tag-non-production",
         "xcode"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-19",
       "archived": false,
       "kind": "MCP servers"
     },
@@ -3070,10 +3114,10 @@
       "full_name": "jacob-bd/gemini-notebook-mcp-cli",
       "url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli",
       "desc": "Programmatic access to Gemini Notebook - via command-line interface (CLI), Model Context Protocol (MCP) server, and AI agent skills.",
-      "stars": 6522,
+      "stars": 6562,
       "lang": "Python",
       "topics": [],
-      "pushed": "2026-11-14",
+      "pushed": "2026-11-22",
       "archived": false,
       "kind": "MCP servers"
     },
@@ -3081,7 +3125,7 @@
       "full_name": "executeautomation/mcp-playwright",
       "url": "https://github.com/executeautomation/mcp-playwright",
       "desc": "Playwright Model Context Protocol Server - Tool to automate Browsers and APIs in Claude Desktop, Cline, Cursor IDE and More 🔌",
-      "stars": 5683,
+      "stars": 5682,
       "lang": "TypeScript",
       "topics": [],
       "pushed": "2025-12-13",
@@ -3089,19 +3133,16 @@
       "kind": "MCP"
     },
     {
-      "full_name": "nanbingxyz/5ire",
-      "url": "https://github.com/nanbingxyz/5ire",
-      "desc": "5ire is a cross-platform desktop AI assistant, MCP client. It compatible with major service providers,  supports local knowledge base and  tools via model context protocol servers .",
-      "stars": 5374,
-      "lang": "TypeScript",
+      "full_name": "modelcontextprotocol/go-sdk",
+      "url": "https://github.com/modelcontextprotocol/go-sdk",
+      "desc": "The official Go SDK for Model Context Protocol servers and clients. Maintained in collaboration with Google.",
+      "stars": 5384,
+      "lang": "Go",
       "topics": [
-        "knowledge-base",
-        "llms",
-        "mcp",
-        "mcp-client",
-        "model-context-protocol"
+        "go",
+        "mcp"
       ],
-      "pushed": "2026-11-05",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "MCP servers"
     },
@@ -3109,7 +3150,7 @@
       "full_name": "wong2/awesome-mcp-servers",
       "url": "https://github.com/wong2/awesome-mcp-servers",
       "desc": "A curated list of Model Context Protocol (MCP) servers",
-      "stars": 4409,
+      "stars": 4417,
       "lang": null,
       "topics": [],
       "pushed": "2026-07-13",
@@ -3120,12 +3161,12 @@
       "full_name": "punkpeye/awesome-remote-mcp-servers",
       "url": "https://github.com/punkpeye/awesome-remote-mcp-servers",
       "desc": "A collection of remote MCP servers.",
-      "stars": 3321,
+      "stars": 3871,
       "lang": null,
       "topics": [
         "mcp"
       ],
-      "pushed": "2026-11-06",
+      "pushed": "2026-11-22",
       "archived": false,
       "kind": "Meta"
     },
@@ -3133,10 +3174,10 @@
       "full_name": "supercorp-ai/supergateway",
       "url": "https://github.com/supercorp-ai/supergateway",
       "desc": "Run MCP stdio servers over HTTP streamable, SSE and SSE over stdio. AI gateway.",
-      "stars": 2962,
+      "stars": 2979,
       "lang": "TypeScript",
       "topics": [],
-      "pushed": "2026-11-10",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Gateway"
     },
@@ -3144,7 +3185,7 @@
       "full_name": "samanhappy/mcphub",
       "url": "https://github.com/samanhappy/mcphub",
       "desc": "Self-hosted MCP gateway and control plane for connecting, controlling, and operating MCP servers.",
-      "stars": 2694,
+      "stars": 2752,
       "lang": "TypeScript",
       "topics": [
         "mcp",
@@ -3153,7 +3194,7 @@
         "mcp-router",
         "mcp-server"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Gateway"
     },
@@ -3161,7 +3202,7 @@
       "full_name": "AmoyLab/Unla",
       "url": "https://github.com/AmoyLab/Unla",
       "desc": "🧩 MCP Gateway - A lightweight gateway service that instantly transforms existing MCP Servers and APIs into MCP servers with zero code changes. Features Docker deployment and management UI, requiring no infrastructure mod",
-      "stars": 2257,
+      "stars": 2264,
       "lang": "TypeScript",
       "topics": [
         "awesome",
@@ -3179,7 +3220,7 @@
       "full_name": "chatmcp/mcpso",
       "url": "https://github.com/chatmcp/mcpso",
       "desc": "directory for Awesome MCP Servers",
-      "stars": 2119,
+      "stars": 2123,
       "lang": "TypeScript",
       "topics": [
         "awesome-mcp-servers",
@@ -3196,7 +3237,7 @@
       "full_name": "composio-community/awesome-claude-plugins",
       "url": "https://github.com/composio-community/awesome-claude-plugins",
       "desc": "A curated list of Plugins that let you extend Claude Code with custom commands, agents, hooks, and MCP servers through the plugin system.",
-      "stars": 1997,
+      "stars": 2006,
       "lang": "JavaScript",
       "topics": [
         "anthropic",
@@ -3214,7 +3255,7 @@
       "full_name": "alexgaoth/awesome-reverse-engineered",
       "url": "https://github.com/alexgaoth/awesome-reverse-engineered",
       "desc": "Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps, APIs, devices, protocols, file formats, games and AI tools. Search site + agent skill + MCP server, refreshed nightly.",
-      "stars": 1435,
+      "stars": 1537,
       "lang": "Python",
       "topics": [
         "agent-skills",
@@ -3224,7 +3265,7 @@
         "claude-code",
         "decompilation"
       ],
-      "pushed": "2026-11-15",
+      "pushed": "2026-11-22",
       "archived": false,
       "kind": "Meta"
     },
@@ -3232,7 +3273,7 @@
       "full_name": "fatwang2/search2ai",
       "url": "https://github.com/fatwang2/search2ai",
       "desc": "Self-hosted search gateway for AI agents. Unified search, news and page extraction with provider fallback. REST API, MCP server and TypeScript library.",
-      "stars": 1288,
+      "stars": 1286,
       "lang": "TypeScript",
       "topics": [
         "ai-agents",
@@ -3242,7 +3283,7 @@
         "mcp-server",
         "openai-compatible"
       ],
-      "pushed": "2026-11-11",
+      "pushed": "2026-11-17",
       "archived": false,
       "kind": "Gateway"
     },
@@ -3250,7 +3291,7 @@
       "full_name": "jaw9c/awesome-remote-mcp-servers",
       "url": "https://github.com/jaw9c/awesome-remote-mcp-servers",
       "desc": "Remote MCP Servers",
-      "stars": 1188,
+      "stars": 1198,
       "lang": null,
       "topics": [],
       "pushed": "2026-11-09",
@@ -3261,7 +3302,7 @@
       "full_name": "DemonDamon/AgenticX",
       "url": "https://github.com/DemonDamon/AgenticX",
       "desc": "AgenticX is a unified, production-ready multi-agent platform — Python SDK + CLI (agx) + Studio server + Machi desktop app. Features Meta-Agent orchestration, 15+ LLM providers, MCP Hub, hierarchical memory, avatar & grou",
-      "stars": 1106,
+      "stars": 1175,
       "lang": "Python",
       "topics": [
         "agent-framework",
@@ -3271,7 +3312,7 @@
         "chatbot",
         "desktop-app"
       ],
-      "pushed": "2026-11-15",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Gateway"
     }
@@ -3281,7 +3322,7 @@
       "full_name": "ComposioHQ/composio",
       "url": "https://github.com/ComposioHQ/composio",
       "desc": "Composio powers 1000+ toolkits, tool search, context management, authentication, and a sandboxed workbench to help you build AI agents that turn intent into action.",
-      "stars": 31107,
+      "stars": 31265,
       "lang": "TypeScript",
       "topics": [
         "agentic-ai",
@@ -3291,7 +3332,7 @@
         "aiagents",
         "developer-tools"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Composio"
     },
@@ -3299,7 +3340,7 @@
       "full_name": "langchain4j/langchain4j",
       "url": "https://github.com/langchain4j/langchain4j",
       "desc": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including",
-      "stars": 13411,
+      "stars": 13437,
       "lang": "Java",
       "topics": [
         "anthropic",
@@ -3309,7 +3350,7 @@
         "gemini",
         "gpt"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Frameworks"
     },
@@ -3317,7 +3358,7 @@
       "full_name": "Atmosphere/atmosphere",
       "url": "https://github.com/Atmosphere/atmosphere",
       "desc": "Portable AI agent runtime for the JVM. One @Agent class runs on Spring AI, LangChain4j, Anthropic, or 9 more behind one SPI. Token streaming, tool calls, human approvals, and governance over WebSocket, SSE, gRPC, or WebT",
-      "stars": 3834,
+      "stars": 3837,
       "lang": "Java",
       "topics": [
         "a2a",
@@ -3327,7 +3368,7 @@
         "anthropic",
         "crewai"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "crewAI"
     },
@@ -3335,7 +3376,7 @@
       "full_name": "jgravelle/AutoGroq",
       "url": "https://github.com/jgravelle/AutoGroq",
       "desc": "AutoGroq is a groundbreaking tool that revolutionizes the way users interact with Autogen™ and other AI assistants. By dynamically generating tailored teams of AI agents based on your project requirements, AutoGroq elimi",
-      "stars": 1509,
+      "stars": 1508,
       "lang": "Python",
       "topics": [
         "agents",
@@ -3371,7 +3412,7 @@
       "full_name": "ArcadeAI/arcade-mcp",
       "url": "https://github.com/ArcadeAI/arcade-mcp",
       "desc": "MCP Server Framework and Tool Development library for building custom capabilities into agents. ",
-      "stars": 1100,
+      "stars": 1105,
       "lang": "Python",
       "topics": [
         "ai",
@@ -3381,7 +3422,7 @@
         "claude-code",
         "claude-mcp"
       ],
-      "pushed": "2026-11-13",
+      "pushed": "2026-11-20",
       "archived": false,
       "kind": "Frameworks"
     },
@@ -3389,10 +3430,10 @@
       "full_name": "ComposioHQ/trustclaw",
       "url": "https://github.com/ComposioHQ/trustclaw",
       "desc": "A self-hostable personal AI agent with vector memory, Composio tools, and Telegram.",
-      "stars": 916,
+      "stars": 919,
       "lang": "TypeScript",
       "topics": [],
-      "pushed": "2026-11-05",
+      "pushed": "2026-11-17",
       "archived": false,
       "kind": "Composio"
     },
@@ -3400,7 +3441,7 @@
       "full_name": "shuxiachai/academic-commercialization-agent",
       "url": "https://github.com/shuxiachai/academic-commercialization-agent",
       "desc": "AI multi-agent tool that turns research papers into cited commercialization and tech-transfer assessments: TRL, patent landscape, market and risks. CrewAI + FastAPI, with a reproducible benchmark.",
-      "stars": 813,
+      "stars": 819,
       "lang": "Python",
       "topics": [
         "academic-research",
@@ -3410,7 +3451,7 @@
         "ai-research",
         "checkpointing"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "crewAI"
     },
@@ -3418,7 +3459,7 @@
       "full_name": "rnadigital/agentcloud",
       "url": "https://github.com/rnadigital/agentcloud",
       "desc": "Agent Cloud is like having your own GPT builder with a bunch extra goodies. The GUI features 1) RAG pipeline which can natively embed 260+ datasources 2) Create Conversational apps (like GPTs) 3) Create Multi Agent proce",
-      "stars": 692,
+      "stars": 689,
       "lang": "TypeScript",
       "topics": [
         "ai",
@@ -3454,7 +3495,7 @@
       "full_name": "Upsonic/Tiger",
       "url": "https://github.com/Upsonic/Tiger",
       "desc": "Neuralink for your AI Agents - LangChain - Autogen - CrewAI",
-      "stars": 473,
+      "stars": 472,
       "lang": "Python",
       "topics": [
         "agent",
@@ -3472,7 +3513,7 @@
       "full_name": "alexfazio/crewAI-quickstart",
       "url": "https://github.com/alexfazio/crewAI-quickstart",
       "desc": "A collection of notebooks, cookbooks, and recipes showcasing fun and effective ways to use CrewAI's agentic workflow implementations and tools.",
-      "stars": 426,
+      "stars": 425,
       "lang": "Jupyter Notebook",
       "topics": [
         "agents",
@@ -3487,7 +3528,7 @@
       "full_name": "Repello-AI/Agent-Wiz",
       "url": "https://github.com/Repello-AI/Agent-Wiz",
       "desc": "A CLI tool for threat modeling and visualizing AI agents built using popular frameworks like LangGraph, AutoGen, CrewAI, and more.",
-      "stars": 397,
+      "stars": 398,
       "lang": "Python",
       "topics": [
         "agent",
@@ -3534,7 +3575,7 @@
       "full_name": "GetStream/ai-agent-tools-catalog",
       "url": "https://github.com/GetStream/ai-agent-tools-catalog",
       "desc": "Explore the must-have external ready-made toolkits to integrate with your AI agents built with Python and TypeScript",
-      "stars": 242,
+      "stars": 247,
       "lang": null,
       "topics": [
         "agent",
@@ -3552,7 +3593,7 @@
       "full_name": "velocitybolt/open-extract",
       "url": "https://github.com/velocitybolt/open-extract",
       "desc": "Structured Data Extractor for AI Agents. Search your documents or the web for specific data and get it back in JSON or Markdown in a single tool call.",
-      "stars": 192,
+      "stars": 191,
       "lang": "Python",
       "topics": [
         "agent-tools",
@@ -3770,7 +3811,7 @@
       "full_name": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
       "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "stars": 210607,
+      "stars": 211917,
       "lang": "TypeScript",
       "topics": [
         "ai",
@@ -3780,7 +3821,7 @@
         "data-flow",
         "development"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "MCP servers"
     },
@@ -3788,7 +3829,7 @@
       "full_name": "enescingoz/awesome-n8n-templates",
       "url": "https://github.com/enescingoz/awesome-n8n-templates",
       "desc": "280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, RAG   chatbots, email automation, social media, DevOps, and do",
-      "stars": 26437,
+      "stars": 26543,
       "lang": null,
       "topics": [
         "ai-agents",
@@ -3806,7 +3847,7 @@
       "full_name": "langbot-app/LangBot",
       "url": "https://github.com/langbot-app/LangBot",
       "desc": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GP",
-      "stars": 19040,
+      "stars": 19170,
       "lang": "Python",
       "topics": [
         "agent",
@@ -3816,7 +3857,7 @@
         "dingtalk",
         "discord"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Dify"
     },
@@ -3824,7 +3865,7 @@
       "full_name": "restyler/awesome-n8n",
       "url": "https://github.com/restyler/awesome-n8n",
       "desc": "Useful n8n resources: list of community nodes and tutorials",
-      "stars": 3005,
+      "stars": 3010,
       "lang": null,
       "topics": [],
       "pushed": "2026-01-20",
@@ -3835,7 +3876,7 @@
       "full_name": "dariubs/awesome-workflow-automation",
       "url": "https://github.com/dariubs/awesome-workflow-automation",
       "desc": "A curated list of Workflow Automation  Software, Engines and Tools",
-      "stars": 1269,
+      "stars": 1272,
       "lang": null,
       "topics": [
         "activepieces",
@@ -3853,7 +3894,7 @@
       "full_name": "junjiem/dify-plugin-repackaging",
       "url": "https://github.com/junjiem/dify-plugin-repackaging",
       "desc": "Scripting tool for downloading Dify plugin package from Dify Marketplace and Github and repackaging [true] offline package.",
-      "stars": 771,
+      "stars": 773,
       "lang": "Shell",
       "topics": [
         "dify",
@@ -3867,10 +3908,10 @@
       "full_name": "langgenius/dify-official-plugins",
       "url": "https://github.com/langgenius/dify-official-plugins",
       "desc": "",
-      "stars": 642,
+      "stars": 644,
       "lang": "Python",
       "topics": [],
-      "pushed": "2026-11-13",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Dify"
     },
@@ -3878,10 +3919,10 @@
       "full_name": "langgenius/dify-plugins",
       "url": "https://github.com/langgenius/dify-plugins",
       "desc": "All Dify Plugins listed in Dify Marketplace, plus illustrated plugin examples.",
-      "stars": 561,
+      "stars": 564,
       "lang": "Python",
       "topics": [],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Dify"
     },
@@ -3921,7 +3962,7 @@
       "full_name": "bowenliang123/markdown-exporter",
       "url": "https://github.com/bowenliang123/markdown-exporter",
       "desc": "An Agent Skill and Dify plugin to transform Markdown to files of DOCX, PPTX, XLSX, PNG, PDF, HTML, MD, CSV, JSON, XML.",
-      "stars": 274,
+      "stars": 275,
       "lang": "Python",
       "topics": [
         "agent-skills",
@@ -3937,7 +3978,7 @@
       "full_name": "WoodGoose/awesome-cow-plugins",
       "url": "https://github.com/WoodGoose/awesome-cow-plugins",
       "desc": "这个仓库主要是收集CoW(chatgpt-on-wechat)与DoW(dify-on-wechat)的插件，欢迎补充加入看到、用过或新开发的插件。",
-      "stars": 213,
+      "stars": 216,
       "lang": null,
       "topics": [
         "ai",
@@ -3955,7 +3996,7 @@
       "full_name": "Synaptiv-AI/awesome-n8n",
       "url": "https://github.com/Synaptiv-AI/awesome-n8n",
       "desc": "Welcome to Awesome n8n – your new favorite destination for everything related to advanced n8n workflows, templates, and resources. After a monumental effort and countless hours of work, we have successfully created a cle",
-      "stars": 193,
+      "stars": 192,
       "lang": null,
       "topics": [
         "llms-txt",
@@ -4046,7 +4087,7 @@
       "stars": 144,
       "lang": "HTML",
       "topics": [],
-      "pushed": "2026-01-21",
+      "pushed": "2026-11-22",
       "archived": false,
       "kind": "n8n"
     },
@@ -4070,7 +4111,7 @@
       "full_name": "ScraperNode/awesome-n8n-templates",
       "url": "https://github.com/ScraperNode/awesome-n8n-templates",
       "desc": "🔥 The largest open-source collection of n8n workflow templates — 8,697+ ready-to-import workflows across 25 categories, 236 integrations, and 11 use cases.",
-      "stars": 121,
+      "stars": 123,
       "lang": "Astro",
       "topics": [
         "ai-agents",
@@ -4091,7 +4132,7 @@
       "stars": 120,
       "lang": "JavaScript",
       "topics": [],
-      "pushed": "2025-07-06",
+      "pushed": "2026-11-19",
       "archived": false,
       "kind": "n8n"
     },
@@ -4099,7 +4140,7 @@
       "full_name": "mbakgun/n8n-slack-socket-mode",
       "url": "https://github.com/mbakgun/n8n-slack-socket-mode",
       "desc": "This n8n community node enables Slack Socket Mode within your n8n workflows.  Note : Heym (https://heym.run) has slack event subs capabilities",
-      "stars": 94,
+      "stars": 92,
       "lang": "TypeScript",
       "topics": [
         "bun",
@@ -4136,7 +4177,7 @@
       "stars": 74,
       "lang": "TypeScript",
       "topics": [],
-      "pushed": "2026-11-10",
+      "pushed": "2026-11-21",
       "archived": false,
       "kind": "n8n"
     },
@@ -4174,7 +4215,7 @@
       "full_name": "EverMind-AI/EverOS",
       "url": "https://github.com/EverMind-AI/EverOS",
       "desc": "One portable memory layer for every AI agent: local-first, Markdown-native, user-owned, and self-evolving across apps, tools, and workflows.",
-      "stars": 13925,
+      "stars": 13979,
       "lang": "Python",
       "topics": [
         "agent-memory",
@@ -4184,7 +4225,7 @@
         "clawdbot",
         "clawdbot-skill"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Local LLM"
     },
@@ -4192,7 +4233,7 @@
       "full_name": "holaboss-ai/holaOS",
       "url": "https://github.com/holaboss-ai/holaOS",
       "desc": "Open-source agentic workspace enterprises can make their own. Connect the systems you already run — 100+ integrations, MCP, chat tools, apps, browser, local files — with shared memory. Any agent (Claude Code, Codex), any",
-      "stars": 11444,
+      "stars": 11356,
       "lang": "TypeScript",
       "topics": [
         "agent",
@@ -4202,7 +4243,7 @@
         "ai",
         "ai-agent"
       ],
-      "pushed": "2026-11-15",
+      "pushed": "2026-11-21",
       "archived": false,
       "kind": "Local LLM"
     },
@@ -4210,7 +4251,7 @@
       "full_name": "osaurus-ai/osaurus",
       "url": "https://github.com/osaurus-ai/osaurus",
       "desc": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
-      "stars": 8172,
+      "stars": 8201,
       "lang": "Swift",
       "topics": [
         "anthropic",
@@ -4220,7 +4261,7 @@
         "llm",
         "mcp"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Local LLM"
     },
@@ -4228,7 +4269,7 @@
       "full_name": "gptme/gptme",
       "url": "https://github.com/gptme/gptme",
       "desc": "Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top!",
-      "stars": 4485,
+      "stars": 4492,
       "lang": "Python",
       "topics": [
         "agent",
@@ -4238,7 +4279,7 @@
         "anthropic",
         "autonomous-agents"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Local LLM"
     },
@@ -4246,10 +4287,10 @@
       "full_name": "StartupHakk/OpenMonoAgent.ai",
       "url": "https://github.com/StartupHakk/OpenMonoAgent.ai",
       "desc": "(BETA) AI shouldn't have a meter. Unlimited tokens. Forever. Your machine. Your agent. Use it from anywhere. Terminal-native coding agent powered by local LLMs — 100% open source, free forever, and installed with a singl",
-      "stars": 1919,
+      "stars": 1927,
       "lang": "C#",
       "topics": [],
-      "pushed": "2026-11-06",
+      "pushed": "2026-11-18",
       "archived": false,
       "kind": "Local LLM"
     },
@@ -4257,7 +4298,7 @@
       "full_name": "ling-stack-org/ling-stack",
       "url": "https://github.com/ling-stack-org/ling-stack",
       "desc": "Local-first AI teammate workspace. Bring your own models and keep project conversations, tool approvals, and results together.",
-      "stars": 981,
+      "stars": 983,
       "lang": "TypeScript",
       "topics": [
         "agent",
@@ -4267,7 +4308,7 @@
         "ai",
         "ai-agents"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Local LLM"
     },
@@ -4275,7 +4316,7 @@
       "full_name": "artokun/comfyui-mcp",
       "url": "https://github.com/artokun/comfyui-mcp",
       "desc": "Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video & audio, authors and runs workflows, and edits your live graph in natural language on ANY LLM (Claude, ChatGPT",
-      "stars": 930,
+      "stars": 952,
       "lang": "TypeScript",
       "topics": [
         "agent-skills",
@@ -4285,7 +4326,7 @@
         "comfyui",
         "comfyui-extension"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Local LLM"
     },
@@ -4293,7 +4334,7 @@
       "full_name": "Haervwe/open-webui-tools",
       "url": "https://github.com/Haervwe/open-webui-tools",
       "desc": "Open‑WebUI Tools is a modular toolkit designed to extend and enrich your Open WebUI instance, turning it into a powerful AI workstation. With a suite of over 15 specialized tools, function pipelines, and filters, this pr",
-      "stars": 837,
+      "stars": 839,
       "lang": "Python",
       "topics": [
         "academic-research",
@@ -4311,7 +4352,7 @@
       "full_name": "jonigl/mcp-client-for-ollama",
       "url": "https://github.com/jonigl/mcp-client-for-ollama",
       "desc": "Harness the power of local LLMs with this TUI MCP Client for Ollama. Featuring all core MCP primitives (tools, prompts, resources), agent mode, multi-server, model switching, streaming responses, human-in-the-loop, think",
-      "stars": 836,
+      "stars": 839,
       "lang": "Python",
       "topics": [
         "agentic-ai",
@@ -4321,25 +4362,7 @@
         "linux",
         "local-llm"
       ],
-      "pushed": "2026-10-13",
-      "archived": false,
-      "kind": "Local LLM"
-    },
-    {
-      "full_name": "kitfunso/hippo-memory",
-      "url": "https://github.com/kitfunso/hippo-memory",
-      "desc": "Stop re-teaching your agent. Make your agent's memory work like a brain. Hippo is long-term memory for coding agents. It's a critical layer for your AI harness that connects across your different tools (Cursor, Claude Co",
-      "stars": 793,
-      "lang": "TypeScript",
-      "topics": [
-        "agent-memory",
-        "ai-agents",
-        "ai-memory",
-        "claude-code",
-        "claude-code-plugin",
-        "codex"
-      ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-19",
       "archived": false,
       "kind": "Local LLM"
     },
@@ -4347,7 +4370,7 @@
       "full_name": "mikehasa/agentacct",
       "url": "https://github.com/mikehasa/agentacct",
       "desc": "See what your coding agents did and what it cost. Breaks each task down into work steps — tools used, files changed, tests run, time and tokens spent. Local-first dashboard for Claude Code, Codex, OpenCode, and more. No ",
-      "stars": 759,
+      "stars": 758,
       "lang": "Python",
       "topics": [
         "agent-observability",
@@ -4365,7 +4388,7 @@
       "full_name": "alexziskind1/llama-throughput-lab",
       "url": "https://github.com/alexziskind1/llama-throughput-lab",
       "desc": "Interactive launcher and benchmarking harness for llama.cpp server throughput, with tests, sweeps, and round‑robin load tools.",
-      "stars": 482,
+      "stars": 483,
       "lang": "Python",
       "topics": [],
       "pushed": "2026-02-08",
@@ -4394,7 +4417,7 @@
       "full_name": "llm-guy/jarvis",
       "url": "https://github.com/llm-guy/jarvis",
       "desc": "Jarvis is a voice-activated, conversational AI assistant powered by a local LLM (Qwen via Ollama). It listens for a wake word, processes spoken commands using a local language model with LangChain, and responds out loud ",
-      "stars": 340,
+      "stars": 343,
       "lang": "Python",
       "topics": [],
       "pushed": "2025-09-08",
@@ -4404,8 +4427,8 @@
     {
       "full_name": "HoldMyBeer-gg/blenderwright",
       "url": "https://github.com/HoldMyBeer-gg/blenderwright",
-      "desc": "MCP server for Blender. Hundreds of tools for modeling, materials, rendering and more, driven by Claude, Cursor, Codex, Ollama, llama.cpp, or any MCP client.",
-      "stars": 198,
+      "desc": "MCP server for Blender. Hundreds of tools for modeling, materials, rendering and more over a signed local socket, raw Python off by default. Works with Claude, Cursor, Codex, Ollama, llama.cpp, or any MCP client.",
+      "stars": 205,
       "lang": "Python",
       "topics": [
         "3d",
@@ -4415,7 +4438,7 @@
         "blender-addon",
         "blender-mcp"
       ],
-      "pushed": "2026-11-05",
+      "pushed": "2026-11-20",
       "archived": false,
       "kind": "llama.cpp"
     },
@@ -4423,7 +4446,7 @@
       "full_name": "civai-technologies/cursor-agent",
       "url": "https://github.com/civai-technologies/cursor-agent",
       "desc": "Cursor Agent Tools - A Python-based AI agent that replicates Cursor's coding assistant capabilities, enabling function calling, code generation, and intelligent coding assistance with Claude, OpenAI, and locally hosted O",
-      "stars": 137,
+      "stars": 136,
       "lang": "Python",
       "topics": [
         "agent",
@@ -4441,7 +4464,7 @@
       "full_name": "icebaker/ruby-nano-bots",
       "url": "https://github.com/icebaker/ruby-nano-bots",
       "desc": "Ruby Implementation of Nano Bots: small, AI-powered bots that can be easily shared as a single file, designed to support multiple providers such as Anthropic Claude, Cohere Command, Google Gemini, Maritaca AI, Mistral AI",
-      "stars": 128,
+      "stars": 127,
       "lang": "Lua",
       "topics": [
         "anthropic",
@@ -4475,7 +4498,7 @@
       "full_name": "KochC/opencode-llm-proxy",
       "url": "https://github.com/KochC/opencode-llm-proxy",
       "desc": "Local OpenCode-backed LLM gateway for OpenAI, Anthropic, Gemini, and Responses API-compatible tools, with streaming and tool/function calling.",
-      "stars": 88,
+      "stars": 92,
       "lang": "JavaScript",
       "topics": [
         "ai-gateway",
@@ -4485,7 +4508,7 @@
         "gemini",
         "github-copilot"
       ],
-      "pushed": "2026-11-11",
+      "pushed": "2026-11-20",
       "archived": false,
       "kind": "Ollama"
     },
@@ -4503,11 +4526,11 @@
     {
       "full_name": "yazon/flexllama",
       "url": "https://github.com/yazon/flexllama",
-      "desc": "🚀 FlexLLama - Lightweight self-hosted tool for running multiple llama.cpp server instances with OpenAI v1 API compatibility and multi-GPU support",
+      "desc": "FlexLLama - Lightweight self-hosted tool for running multiple llama.cpp server instances with OpenAI v1 API compatibility and multi-GPU support",
       "stars": 63,
       "lang": "Python",
       "topics": [],
-      "pushed": "2026-09-26",
+      "pushed": "2026-11-20",
       "archived": false,
       "kind": "llama.cpp"
     },
@@ -4535,7 +4558,7 @@
       "full_name": "OpenCoworkAI/open-cowork",
       "url": "https://github.com/OpenCoworkAI/open-cowork",
       "desc": "Open-source AI agent desktop app for Windows & macOS. One-click install Claude Code, MCP tools, and Skills — with sandbox isolation, multi-model support, and Feishu/Slack integration.",
-      "stars": 2281,
+      "stars": 2286,
       "lang": "TypeScript",
       "topics": [
         "ai-agent",
@@ -4553,7 +4576,7 @@
       "full_name": "agentes-chat/agentes-chat",
       "url": "https://github.com/agentes-chat/agentes-chat",
       "desc": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, m",
-      "stars": 1601,
+      "stars": 1984,
       "lang": "TypeScript",
       "topics": [
         "agentic-ai",
@@ -4563,7 +4586,7 @@
         "claude",
         "claude-code"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Slack"
     },
@@ -4571,7 +4594,7 @@
       "full_name": "lemma-work/lemma-platform",
       "url": "https://github.com/lemma-work/lemma-platform",
       "desc": "Multiplayer harness that shapes around your work. Agents, apps and workflows your team shares, used from Slack, Telegram, WhatsApp, Teams, Email, Web or your own AI agent.",
-      "stars": 652,
+      "stars": 658,
       "lang": "Python",
       "topics": [
         "agent-harness",
@@ -4581,7 +4604,7 @@
         "codex",
         "internal-tools"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Slack"
     },
@@ -4589,7 +4612,7 @@
       "full_name": "shaharia-lab/slackcli",
       "url": "https://github.com/shaharia-lab/slackcli",
       "desc": "Slack CLI for humans and AI agents. Read, send, search and reply across one or many Slack workspaces from the terminal. No Slack app needed.",
-      "stars": 279,
+      "stars": 283,
       "lang": "TypeScript",
       "topics": [
         "ai-agents",
@@ -4599,7 +4622,25 @@
         "cli",
         "developer-tools"
       ],
-      "pushed": "2026-11-15",
+      "pushed": "2026-11-23",
+      "archived": false,
+      "kind": "Slack"
+    },
+    {
+      "full_name": "thomasbek3/hermes-bot-kit",
+      "url": "https://github.com/thomasbek3/hermes-bot-kit",
+      "desc": "A chat-app Bot Mode for Hermes Desktop, plus a live view of your bots' computers. One-line install your AI agent can run; optional Slack, email-draft and remote-Mac add-ons.",
+      "stars": 252,
+      "lang": "JavaScript",
+      "topics": [
+        "agent-plugins",
+        "agents",
+        "ai-agents",
+        "bot-mode",
+        "chat-ui",
+        "computer-use"
+      ],
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Slack"
     },
@@ -4607,7 +4648,7 @@
       "full_name": "suitedaces/dorabot",
       "url": "https://github.com/suitedaces/dorabot",
       "desc": "macOS app for 24/7 AI agents in an IDE with memory, scheduled tasks, browser use + access to Whatsapp, Telegram, Slack.",
-      "stars": 247,
+      "stars": 249,
       "lang": "TypeScript",
       "topics": [
         "ai-agent",
@@ -4617,7 +4658,7 @@
         "claude-agent-sdk",
         "electron"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Slack"
     },
@@ -4635,7 +4676,7 @@
         "chatbot",
         "discord"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Telegram"
     },
@@ -4643,7 +4684,7 @@
       "full_name": "AbuZar-Ansarii/PocketStrike-AI",
       "url": "https://github.com/AbuZar-Ansarii/PocketStrike-AI",
       "desc": "Turn Android Termux into an autonomous AI agent and security orchestrator. Powered by a local ReAct framework with 50 system tools and MCP support, a background task   │ scheduler, on-device ADB controls, and a unified W",
-      "stars": 107,
+      "stars": 108,
       "lang": "Python",
       "topics": [
         "ai",
@@ -4661,7 +4702,7 @@
       "full_name": "0xtbug/telbot",
       "url": "https://github.com/0xtbug/telbot",
       "desc": "Go-based tool for managing Telkomsel accounts via Telegram Bot, Terminal CLI, or MCP Server (for AI agents).",
-      "stars": 84,
+      "stars": 86,
       "lang": "Go",
       "topics": [
         "ai-agents",
@@ -4676,7 +4717,7 @@
       "full_name": "Bredrumb/TomoriBot",
       "url": "https://github.com/Bredrumb/TomoriBot",
       "desc": "A highly customizable personal AI assistant for Discord featuring smart agentic AI features such as memory, personas, tool usage, and more! ｜ 長期記憶やペルソナ、ツール連携を完備。 次世代の「自律型AIエージェント」Discordボット！",
-      "stars": 66,
+      "stars": 67,
       "lang": "TypeScript",
       "topics": [
         "agentic-ai",
@@ -4686,7 +4727,7 @@
         "llm",
         "mcp"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Discord"
     },
@@ -4694,7 +4735,7 @@
       "full_name": "s-nagaev/chibi",
       "url": "https://github.com/s-nagaev/chibi",
       "desc": "Your Digital Companion. Self-hosted Telegram bot orchestrating multiple AI providers (OpenAI, Anthropic, Google, xAI, DeepSeek, Mistral, Alibaba, MiniMax) with autonomous agent capabilities, MCP integrations, and async t",
-      "stars": 56,
+      "stars": 57,
       "lang": "Python",
       "topics": [
         "ai-agent",
@@ -4704,7 +4745,7 @@
         "claude",
         "deepseek"
       ],
-      "pushed": "2026-11-16",
+      "pushed": "2026-11-23",
       "archived": false,
       "kind": "Telegram"
     }
